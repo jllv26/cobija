@@ -1,6 +1,6 @@
 {
   "autor": "Jimmy Luis Laruta Villarreal",
-  "sobre_mi": "",
+  "sobre_mi": "Soy Jimmy Luis Laruta Villarreal, cobijeño de corazón. Lo que más me gusta de Cobija es su gente amable, su comida y la vida junto al río Acre.",
   "fotos": {
     "portada": "assets/fotos/ciudad.jpg",
     "yo": "assets/fotos/yo.jpg",
@@ -114,19 +114,19 @@
     }
   ],
   "lugares": {
-    "puente": "",
-    "bahia": "",
-    "carretera": "",
-    "iglesia": "",
-    "pinata": "",
-    "rio": ""
+    "puente": "Cruzarlo a pie y estar en Brasil en minutos es algo que solo se vive en Cobija.",
+    "bahia": "Cada octubre nos recuerda que Cobija se defendió con valor.",
+    "carretera": "El carretón muestra lo difícil que era llegar antes a nuestro pueblo.",
+    "iglesia": "Aquí se reúnen las familias en misas, fiestas y procesiones.",
+    "pinata": "Es el lugar favorito de los niños y de las familias los fines de semana.",
+    "rio": "Sus atardeceres desde la orilla son de lo más lindo de la ciudad."
   },
   "comidas_receta_familia": "",
   "danzas_otras": "",
   "economia_familia": "",
   "personaje_actual": {
-    "nombre": "",
-    "descripcion": ""
+    "nombre": "Alfredo Ovando Candía",
+    "descripcion": "Nacido en Cobija en 1918, llegó a ser presidente de Bolivia (1965-1966 y 1969-1970). Es uno de los cobijeños más conocidos de la historia del país."
   },
   "leyenda": "",
   "entrevista": {
