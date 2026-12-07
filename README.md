@@ -1,14 +1,12 @@
 # Mi pueblo, mi identidad y mi cultura · Cobija, la Perla del Acre
 
-Blog de la práctica "Conociendo mi pueblo" (Sociología de la Comunicación). Es un sitio estático, sin instalar nada, publicado con GitHub Pages.
+Blog de la práctica "Conociendo mi pueblo" (Sociología de la Comunicación). Sitio estático para GitHub Pages: https://jllv26.github.io/cobija/
 
 ## Cómo editar
 - `assets/js/config.js`: tu nombre, el enlace del libro de visitas (Google Form) y la lista de fotos de la galería.
-- `assets/fotos/`: fotos con estos nombres exactos (en .jpg): portada, yo, ciudad, majao, locro, masaco, surubi, fiesta, puente, monumento-bahia, carreton, plaza, pinata, rio, lago-bay, entrevistado.
-- `index.html`: los textos. Lo resaltado en amarillo (clase `completar`) es lo que falta escribir con tus palabras.
+- `assets/fotos/`: fotos .jpg con estos nombres: yo, ciudad, majao, locro, masaco, surubi, fiesta, puente, monumento-bahia, carreton, plaza, pinata, rio, lago-bay, entrevistado.
+- `index.html`: los textos. Lo resaltado (clase `completar`) es lo que falta escribir con tus palabras.
 - `assets/video/vlog-cobija.mp4`: el video vertical.
 
-## Publicar
-Settings → Pages → Source: "Deploy from a branch" → rama `main`, carpeta `/ (root)`.
-
-Enlace: https://jllv26.github.io/cobija/
+## Tecnología
+HTML, CSS y JavaScript sin compilación. Animaciones con GSAP 3.13 (ScrollTrigger, SplitText) y scroll suave con Lenis, incluidos localmente en `assets/js/vendor/`. Sonido generado con Web Audio. Modo claro/oscuro.

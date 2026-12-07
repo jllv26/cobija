@@ -1,294 +1,301 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" data-tema="oscuro">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mi pueblo, mi identidad y mi cultura · Cobija, la Perla del Acre</title>
-<meta name="claude:search" content="Blog escolar animado sobre Cobija, capital de Pando en la Amazonía boliviana, con el título Mi pueblo, mi identidad y mi cultura. Presenta historia, comidas típicas, danzas, lugares turísticos, economía, personajes, entrevistas, galería y libro de visitas, con paisaje ilustrado, animaciones al hacer scroll y sonido ambiente opcional.">
+<meta name="claude:search" content="Blog universitario de diseño editorial moderno sobre Cobija, capital de Pando en la Amazonía boliviana, titulado Mi pueblo, mi identidad y mi cultura. Recorre historia, comidas típicas, danzas, lugares turísticos, economía, personajes, entrevistas y galería con tipografía gigante, fondo aurora animado, cuadrícula bento, scroll horizontal, cursor personalizado, modo oscuro y sonido ambiente opcional.">
 <meta name="description" content="Mi pueblo, mi identidad y mi cultura: blog sobre Cobija, Pando (Bolivia). Historia, comidas típicas, danzas, lugares turísticos, economía y personajes.">
 <meta property="og:title" content="Mi pueblo, mi identidad y mi cultura · Cobija">
 <meta property="og:description" content="Conoce Cobija, la Perla del Acre, en la Amazonía boliviana.">
 <meta property="og:image" content="assets/fotos/portada.jpg">
-<meta name="theme-color" content="#0b3d2e">
+<meta name="theme-color" content="#06110d">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/estilo.css">
 </head>
 <body>
 
-<div class="cargando" id="cargando" aria-hidden="true"><div class="hoja-carga"></div><p>Cobija</p></div>
-<div class="progreso" aria-hidden="true"><span class="bote">🛶</span></div>
+<!-- precarga -->
+<div class="precarga" id="precarga" aria-hidden="true">
+  <div class="precarga-num"><span id="pc">0</span>%</div>
+  <p>Cobija · la Perla del Acre</p>
+</div>
 
-<nav class="menu" id="menu" aria-label="Secciones">
-  <a href="#inicio" class="logo">Cobija<span>·</span></a>
-  <div class="menu-der">
-    <button class="sonido" id="btn-sonido" aria-pressed="false" title="Activar sonido ambiente">
-      <span class="ondas" aria-hidden="true"><i></i><i></i><i></i></span><span class="txt">Sonido</span>
-    </button>
-    <button class="menu-btn" aria-label="Abrir menú" aria-expanded="false">☰</button>
-  </div>
-  <ul>
-    <li><a href="#pueblo">Mi pueblo</a></li>
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<div class="grano" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"><span class="cursor-txt"></span></div>
+<div class="barra" aria-hidden="true"></div>
+
+<!-- navegación flotante -->
+<nav class="nav" id="nav" aria-label="Secciones">
+  <a href="#inicio" class="nav-logo" data-cursor="Inicio">Cobija<em>.</em></a>
+  <ul class="nav-links" id="nav-links">
+    <li><a href="#pueblo">Pueblo</a></li>
     <li><a href="#historia">Historia</a></li>
     <li><a href="#comidas">Comidas</a></li>
-    <li><a href="#tradiciones">Danzas</a></li>
+    <li><a href="#danzas">Danzas</a></li>
     <li><a href="#lugares">Lugares</a></li>
     <li><a href="#economia">Economía</a></li>
     <li><a href="#personajes">Personajes</a></li>
     <li><a href="#galeria">Galería</a></li>
-    <li><a href="#visitas">Visitas</a></li>
   </ul>
+  <div class="nav-acc">
+    <button class="pill" id="btn-sonido" aria-pressed="false" data-cursor="Sonido"><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="txt">Sonido</span></button>
+    <button class="pill icono" id="btn-tema" aria-label="Cambiar modo claro u oscuro" data-cursor="Tema">◐</button>
+    <button class="pill icono nav-menu" id="btn-menu" aria-label="Abrir menú" aria-expanded="false">☰</button>
+  </div>
 </nav>
 
-<!-- PORTADA con paisaje ilustrado en capas -->
+<main id="contenido">
+
+<!-- HERO -->
 <header class="hero" id="inicio">
-  <svg class="paisaje" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-    <defs>
-      <linearGradient id="cielo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14324a"/><stop offset=".55" stop-color="#e07a3f"/><stop offset="1" stop-color="#f6c35b"/></linearGradient>
-      <linearGradient id="agua" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e89a4c"/><stop offset="1" stop-color="#0f4c4f"/></linearGradient>
-    </defs>
-    <rect width="1440" height="900" fill="url(#cielo)"/>
-    <g class="capa" data-v="0.08"><circle cx="1040" cy="470" r="90" fill="#ffd98a"/><circle cx="1040" cy="470" r="140" fill="#ffd98a" opacity=".18"/></g>
-    <g class="capa" data-v="0.15" fill="#2c4a3a"><path d="M0 560 Q60 500 120 540 T240 520 T360 545 T480 515 T600 540 T720 510 T840 535 T960 505 T1080 530 T1200 500 T1320 530 T1440 510 V900 H0Z"/></g>
-    <g class="capa" data-v="0.25"><path d="M0 610 Q90 560 170 600 T330 585 T500 605 T680 580 T860 600 T1040 575 T1220 600 T1440 585 V900 H0Z" fill="#1b3a2c"/>
-      <g fill="none" stroke="#0e2219" stroke-width="5"><path d="M560 600 Q720 520 880 600"/><path d="M540 602 H900"/><path d="M600 580 V602 M640 560 V602 M680 548 V602 M720 545 V602 M760 548 V602 M800 560 V602 M840 580 V602" stroke-width="3"/></g>
-    </g>
-    <rect y="640" width="1440" height="260" fill="url(#agua)"/>
-    <g class="olas" stroke="#ffd98a" stroke-width="3" stroke-linecap="round" opacity=".6"><path d="M200 700 h80"/><path d="M900 690 h120"/><path d="M500 740 h60"/><path d="M1150 760 h90"/><path d="M80 790 h70"/><path d="M700 810 h110"/></g>
-    <g class="capa" data-v="0.4" fill="#0a1f17">
-      <path d="M0 900 V520 q30 -60 70 -10 q20 -70 60 -20 q40 -40 50 30 q30 10 20 80 L230 900Z"/>
-      <path d="M90 900 L100 470 L112 900Z"/><path d="M60 520 q40 -40 80 0 q-40 -15 -80 0Z"/>
-      <path d="M1440 900 V500 q-40 -50 -80 0 q-30 -60 -70 -5 q-40 -20 -40 50 q-30 30 -10 90 L1210 900Z"/>
-      <path d="M1330 900 L1340 430 L1352 900Z"/><path d="M1290 470 q50 -45 100 0 q-50 -18 -100 0Z"/>
-    </g>
-    <g class="aves" fill="none" stroke="#14324a" stroke-width="3" stroke-linecap="round"><path d="M300 260 q12 -12 24 0 q12 -12 24 0"/><path d="M360 300 q9 -9 18 0 q9 -9 18 0"/><path d="M1180 230 q12 -12 24 0 q12 -12 24 0"/></g>
-  </svg>
-  <div class="hero-texto">
-    <p class="marca"><span>Blog</span> Cobija, la Perla del Acre</p>
-    <h1><span class="palabra">Mi pueblo,</span> <span class="palabra">mi identidad</span> <span class="palabra">y mi cultura</span></h1>
-    <p class="sub">Cobija · Provincia Nicolás Suárez · Pando · Bolivia</p>
-    <a href="#bienvenida" class="boton">Empezar el recorrido</a>
+  <div class="hero-meta">
+    <span>Práctica · Conociendo mi pueblo</span>
+    <span>Pando · Bolivia</span>
   </div>
-  <div class="raton" aria-hidden="true"><span></span></div>
+  <p class="hero-marca"><span class="punto"></span> Blog · <em>Cobija, la Perla del Acre</em></p>
+  <h1 class="hero-titulo" aria-label="Mi pueblo, mi identidad y mi cultura">
+    <span class="linea"><span>Mi pueblo,</span></span>
+    <span class="linea"><span><em>mi identidad</em></span></span>
+    <span class="linea"><span>y mi cultura</span></span>
+  </h1>
+  <div class="hero-pie">
+    <p class="hero-intro">Un recorrido por la ciudad amazónica donde el río Acre separa Bolivia de Brasil: su historia, sus sabores, su gente.</p>
+    <a href="#bienvenida" class="btn-mag" data-cursor="Vamos"><span>Empezar el recorrido</span><b>↓</b></a>
+  </div>
+  <svg class="sello" viewBox="0 0 200 200" aria-hidden="true">
+    <defs><path id="circulo" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
+    <text><textPath href="#circulo">COBIJA ✦ PANDO ✦ AMAZONÍA ✦ BOLIVIA ✦ </textPath></text>
+  </svg>
 </header>
 
-<main>
+<div class="cinta" aria-hidden="true">
+  <div class="cinta-pista">
+    <span>Perla del Acre</span><b>✦</b><span>Castaña</span><b>✦</b><span>Taquirari</span><b>✦</b><span>Río Acre</span><b>✦</b><span>Majao</span><b>✦</b><span>Batalla de Bahía</span><b>✦</b><span>Frontera</span><b>✦</b>
+    <span>Perla del Acre</span><b>✦</b><span>Castaña</span><b>✦</b><span>Taquirari</span><b>✦</b><span>Río Acre</span><b>✦</b><span>Majao</span><b>✦</b><span>Batalla de Bahía</span><b>✦</b><span>Frontera</span><b>✦</b>
+  </div>
+</div>
 
-<section id="bienvenida" class="seccion bienvenida">
-  <div class="contenedor revelar">
-    <figure class="foto redonda" data-label="Tu foto"><img src="assets/fotos/yo.jpg" alt="Autor del blog" onerror="this.remove()"></figure>
-    <div>
-      <h2>¡Bienvenidos a mi pueblo!</h2>
-      <p>Hola, soy <strong class="autor">[Tu nombre]</strong> y en este blog te presento mi tierra: Cobija, en el corazón de la Amazonía boliviana. <span class="completar">[Una o dos frases tuyas: si naciste aquí, qué es lo que más te gusta de Cobija.]</span></p>
-      <div class="resumen">
-        <a href="#historia">🏛️ Fundada como Bahía en 1896</a>
-        <a href="#comidas">🍲 Majao, locro y masaco</a>
-        <a href="#tradiciones">💃 Taquirari y tipoy</a>
-        <a href="#economia">🌰 Tierra de la castaña</a>
-      </div>
+<!-- BIENVENIDA: texto que se ilumina al hacer scroll -->
+<section class="sec bienvenida" id="bienvenida">
+  <div class="bienv-autor">
+    <figure class="ph circulo" data-label="Tu foto"><img data-foto="yo" alt="Autor del blog" onerror="this.remove()"></figure>
+    <p>Por <b class="autor">[Tu nombre]</b></p>
+  </div>
+  <p class="frase-scroll">Hola, te doy la bienvenida a <em>Cobija</em>, mi tierra: una ciudad joven, verde y de frontera, en el corazón de la Amazonía boliviana. Aquí te cuento su historia, sus sabores, sus fiestas y su gente.</p>
+  <p class="completar">[Una o dos frases tuyas: si naciste aquí y qué es lo que más te gusta de Cobija.]</p>
+</section>
+
+<!-- 01 PRESENTACIÓN: bento -->
+<section class="sec" id="pueblo">
+  <div class="sec-cab"><span class="sec-num">01</span><h2 class="titulo-sec">Presentación<br><em>de mi pueblo</em></h2></div>
+  <div class="bento">
+    <article class="caja c-ficha">
+      <p class="eti">Ficha</p>
+      <dl class="ficha">
+        <div><dt>Nombre</dt><dd>Cobija</dd></div>
+        <div><dt>Departamento</dt><dd>Pando (capital)</dd></div>
+        <div><dt>Provincia</dt><dd>Nicolás Suárez</dd></div>
+        <div><dt>Ubicación</dt><dd>Extremo norte de Bolivia, a orillas del río Acre, frente a Brasiléia y Epitaciolândia (Brasil)</dd></div>
+        <div><dt>Clima</dt><dd>Tropical, cálido y húmedo todo el año</dd></div>
+      </dl>
+    </article>
+    <article class="caja c-num"><p class="eti">Habitantes · Censo 2024</p><b class="cifra" data-n="55114">55.114</b></article>
+    <article class="caja c-num"><p class="eti">Altitud</p><b class="cifra"><span data-n="228">228</span><small> m</small></b></article>
+    <article class="caja c-foto"><figure class="ph" data-label="Vista de la ciudad o del río Acre"><img data-foto="ciudad" alt="Vista de Cobija" onerror="this.remove()"></figure></article>
+    <article class="caja c-mapa">
+      <p class="eti">Frontera viva</p>
+      <svg viewBox="0 0 300 160" class="mapa" aria-label="Esquema: el río Acre separa Cobija (Bolivia) de Brasiléia (Brasil)">
+        <path class="rio" d="M-10 95 C 60 60, 110 130, 170 90 S 260 60, 310 85"/>
+        <circle cx="140" cy="122" r="6" class="pin"/><text x="140" y="148" text-anchor="middle">Cobija · BO</text>
+        <circle cx="175" cy="62" r="4" class="pin b"/><text x="175" y="42" text-anchor="middle">Brasiléia · BR</text>
+        <text x="245" y="98" class="t-rio">río Acre</text>
+      </svg>
+    </article>
+    <article class="caja c-texto">
+      <p>Le dicen <em>"la Perla del Acre"</em> y <em>"el corazón del Amazonas"</em>. Es una ciudad joven que crece rápido: en 1992 tenía poco más de 11 000 habitantes.</p>
+      <div class="bandera" aria-label="Colores de Pando: blanco y verde"><span></span><span></span><p>Los colores de Pando: blanco y verde</p></div>
+    </article>
+  </div>
+</section>
+
+<!-- 02 HISTORIA: scroll horizontal fijado -->
+<section class="sec historia" id="historia">
+  <div class="sec-cab"><span class="sec-num">02</span><h2 class="titulo-sec">Historia<br><em>y fundación</em></h2></div>
+  <div class="h-marco">
+    <div class="h-pista">
+      <article class="hito"><span class="anio">1896</span><h3>Nace "Bahía"</h3><p><b>Fundadores:</b> los hermanos Luciano y Santos Adriázola se establecen a orillas del Acre y llaman al lugar Bahía, en plena fiebre de la goma.</p></article>
+      <article class="hito"><span class="anio">1902</span><h3>Batalla de Bahía</h3><p>El 11 de octubre, la Columna Porvenir (unos 83 civiles entre indígenas, siringueros y trabajadores gomeros) defiende el lugar. Una flecha incendiaria hace estallar la pólvora enemiga. La tradición recuerda al flechero tacana <b>Bruno Racua</b>.</p></article>
+      <article class="hito"><span class="anio">1906</span><h3>Refundación</h3><p>El 9 de febrero, el teniente coronel Enrique Fernández Cornejo refunda la población por orden del general José Manuel Pando.</p></article>
+      <article class="hito"><span class="anio">1908</span><h3>Origen del nombre</h3><p>Recibe el nombre de <b>Cobija</b> en memoria del puerto boliviano del Pacífico perdido en la Guerra del Pacífico, y para no confundirla con el estado brasileño de Bahía.</p></article>
+      <article class="hito"><span class="anio">1938</span><h3>Nace Pando</h3><p>El 24 de septiembre se crea el departamento de Pando, el más joven de Bolivia, con Cobija como capital.</p></article>
+      <article class="hito cita-hito"><p class="cita">“<span class="completar">Lo que te contó tu entrevistado sobre la Cobija de antes.</span>”</p><p class="firma">— [Nombre del entrevistado]</p></article>
     </div>
   </div>
 </section>
 
-<section id="pueblo" class="seccion">
-  <div class="contenedor">
-    <p class="num revelar">01</p>
-    <h2 class="revelar texto-cinetico">Presentación de mi pueblo</h2>
-    <div class="datos">
-      <div class="dato revelar"><b class="contar" data-n="55114">0</b><span>habitantes (Censo 2024)</span></div>
-      <div class="dato revelar"><b class="contar" data-n="228">0</b><span>m sobre el nivel del mar</span></div>
-      <div class="dato revelar"><b class="contar" data-n="1906">0</b><span>año de su refundación</span></div>
-    </div>
-    <div class="dos-col">
-      <div class="revelar">
-        <ul class="ficha">
-          <li><b>Nombre:</b> Cobija</li>
-          <li><b>Departamento:</b> Pando (es la capital)</li>
-          <li><b>Provincia:</b> Nicolás Suárez</li>
-          <li><b>Ubicación:</b> extremo norte de Bolivia, a orillas del río Acre, frente a Brasiléia y Epitaciolândia (Brasil)</li>
-          <li><b>Clima:</b> tropical, cálido y húmedo todo el año</li>
-        </ul>
-        <p>Cobija es una ciudad joven y verde, rodeada de selva. Le dicen <em>"la Perla del Acre"</em> y <em>"el corazón del Amazonas"</em>. Crece rápido: en 1992 tenía poco más de 11 000 habitantes. Los colores de Pando son el <b>blanco</b> y el <b>verde</b>.</p>
-      </div>
-      <figure class="foto revelar inclinar" data-label="Vista de la ciudad o del río Acre"><img src="assets/fotos/ciudad.jpg" alt="Vista de Cobija" onerror="this.remove()"></figure>
-    </div>
+<!-- 03 COMIDAS: índice editorial con imagen flotante -->
+<section class="sec" id="comidas">
+  <div class="sec-cab"><span class="sec-num">03</span><h2 class="titulo-sec">Comidas<br><em>típicas</em></h2></div>
+  <p class="lead">Yuca, plátano, arroz, charque y pescado de río: así sabe la Amazonía. Toca cada plato para ver sus ingredientes y cómo se prepara.</p>
+  <div class="menu-platos" id="platos">
+    <details class="plato" data-foto="majao" data-label="Majao">
+      <summary><span class="p-n">01</span><span class="p-nom">Majao</span><span class="p-tag">plato de fondo</span><span class="p-mas" aria-hidden="true">+</span></summary>
+      <div class="p-cuerpo"><figure class="ph" data-label="Majao"><img data-foto="majao" alt="Majao" onerror="this.remove()"></figure>
+        <div><p><b>Ingredientes:</b> arroz, charque, cebolla, tomate, urucú, huevo y plátano.</p><p><b>Preparación:</b> se fríe el charque desmenuzado con cebolla, tomate y urucú, se añade el arroz y se cocina hasta que quede graneado. Se sirve con huevo frito y plátano frito.</p></div></div>
+    </details>
+    <details class="plato" data-foto="locro" data-label="Locro carretero">
+      <summary><span class="p-n">02</span><span class="p-nom">Locro carretero</span><span class="p-tag">sopa</span><span class="p-mas" aria-hidden="true">+</span></summary>
+      <div class="p-cuerpo"><figure class="ph" data-label="Locro carretero"><img data-foto="locro" alt="Locro carretero con charque y huevo" onerror="this.remove()"></figure>
+        <div><p><b>Ingredientes:</b> arroz, charque, cebolla, tomate, urucú y huevo; se acompaña con yuca y plátano.</p><p><b>Preparación:</b> se fríe el charque con cebolla, tomate y urucú, se agrega agua y arroz y se cocina hasta que quede caldoso. Se sirve con huevo frito encima. Su pariente, el locro de gallina, se hace con gallina criolla.</p></div></div>
+    </details>
+    <details class="plato" data-foto="masaco" data-label="Masaco">
+      <summary><span class="p-n">03</span><span class="p-nom">Masaco</span><span class="p-tag">desayuno</span><span class="p-mas" aria-hidden="true">+</span></summary>
+      <div class="p-cuerpo"><figure class="ph" data-label="Masaco"><img data-foto="masaco" alt="Masaco" onerror="this.remove()"></figure>
+        <div><p><b>Ingredientes:</b> yuca o plátano verde, queso, manteca y sal.</p><p><b>Preparación:</b> la yuca o el plátano se cocinan o fríen y se machacan en tacú con queso hasta formar una masa. Se come con café por la mañana.</p></div></div>
+    </details>
+    <details class="plato" data-foto="surubi" data-label="Pescado de río">
+      <summary><span class="p-n">04</span><span class="p-nom">Pescado de río</span><span class="p-tag">pacú o surubí</span><span class="p-mas" aria-hidden="true">+</span></summary>
+      <div class="p-cuerpo"><figure class="ph" data-label="Pescado de río"><img data-foto="surubi" alt="Pescado de río frito con arroz" onerror="this.remove()"></figure>
+        <div><p><b>Ingredientes:</b> pacú o surubí del río, ajo, limón, sal y harina; se sirve con arroz, yuca y plátano.</p><p><b>Preparación:</b> el pescado se sazona con ajo, sal y limón, se pasa por harina y se fríe en aceite bien caliente hasta que quede dorado. También se prepara sudado, con tomate, cebolla y ají.</p></div></div>
+    </details>
+  </div>
+  <div class="flota" id="flota" aria-hidden="true"><div class="ph" data-label=""></div></div>
+  <div class="bento dos">
+    <article class="caja"><p class="eti">Para acompañar</p><p class="grande">Cuñapé, pan de arroz, chicha de maíz o yuca, jugo de <em>asaí</em> o <em>copoazú</em> y la infaltable <em>castaña</em>.</p></article>
+    <article class="caja"><p class="eti">Así lo preparamos en mi casa</p><p class="completar">[Paso a paso del plato que elijas, contado por tu familia. Si es distinto a la receta de arriba, corrígela.]</p></article>
   </div>
 </section>
 
-<section id="historia" class="seccion oscura">
-  <div class="contenedor">
-    <p class="num revelar">02</p>
-    <h2 class="revelar texto-cinetico">Historia y fundación</h2>
-    <ol class="linea" id="linea">
-      <li class="revelar"><span class="anio">1896</span><div><h3>Nace "Bahía"</h3><p><b>Fundadores:</b> los hermanos Luciano y Santos Adriázola se establecen a orillas del Acre y llaman al lugar Bahía, en plena fiebre de la goma.</p></div></li>
-      <li class="revelar"><span class="anio">1902</span><div><h3>Batalla de Bahía · 11 de octubre</h3><p>La Columna Porvenir, unos 83 civiles entre indígenas, siringueros y trabajadores gomeros, defiende el lugar. Una flecha incendiaria hace estallar la pólvora enemiga. La tradición pandina recuerda al flechero tacana <b>Bruno Racua</b>.</p></div></li>
-      <li class="revelar"><span class="anio">1906</span><div><h3>Refundación · 9 de febrero</h3><p>El teniente coronel Enrique Fernández Cornejo refunda la población por orden del general José Manuel Pando.</p></div></li>
-      <li class="revelar"><span class="anio">1908</span><div><h3>Origen del nombre: Cobija</h3><p>Recibe el nombre de Cobija en memoria del puerto boliviano del Pacífico perdido en la Guerra del Pacífico. Así se evitaba también la confusión con el estado brasileño de Bahía.</p></div></li>
-      <li class="revelar"><span class="anio">1938</span><div><h3>Nace Pando · 24 de septiembre</h3><p>Se crea el departamento de Pando, el más joven de Bolivia, con Cobija como capital.</p></div></li>
-    </ol>
-    <blockquote class="cita revelar"><p class="completar">[Lo que te contó tu entrevistado sobre la Cobija de antes.]</p><cite>— [Nombre del entrevistado]</cite></blockquote>
+<!-- 04 DANZAS -->
+<section class="sec" id="danzas">
+  <div class="sec-cab"><span class="sec-num">04</span><h2 class="titulo-sec">Danzas<br><em>y tradiciones</em></h2></div>
+  <div class="bento">
+    <article class="caja c-danza">
+      <p class="eti">La danza de Pando</p>
+      <h3 class="enorme">Taqui<em>rari</em></h3>
+      <p>Es el ritmo y el baile más característico de Pando y del oriente boliviano. Se baila en pareja, frente a frente, con pasos saltados y alegres. Sus letras suelen ser románticas.</p>
+      <p class="completar">[Otras danzas que se bailan en tu colegio o en el carnaval, según tu entrevista.]</p>
+    </article>
+    <article class="caja c-foto alta"><figure class="ph" data-label="Danza o desfile"><img data-foto="fiesta" alt="Danza típica en Cobija" onerror="this.remove()"></figure></article>
+    <article class="caja"><p class="eti">Vestimenta · ella</p><h3>Tipoy</h3><p>Vestido largo y sin mangas, con flores de colores en el cabello.</p></article>
+    <article class="caja"><p class="eti">Vestimenta · él</p><h3>Camisa blanca</h3><p>Pantalón hasta el tobillo, sombrero de saó y pañoleta al cuello.</p></article>
+  </div>
+  <div class="calendario">
+    <div class="fecha"><b>Feb</b><span>Carnaval y aniversario de Cobija (9 de febrero)</span></div>
+    <div class="fecha"><b>24 Sep</b><span>Aniversario de Pando: desfiles, ferias y música</span></div>
+    <div class="fecha"><b>11 Oct</b><span>Recuerdo de la Batalla de Bahía</span></div>
+    <div class="fecha"><b>Oct</b><span>Fiesta patronal de Nuestra Señora del Pilar</span></div>
   </div>
 </section>
 
-<section id="comidas" class="seccion">
-  <div class="contenedor">
-    <p class="num revelar">03</p>
-    <h2 class="revelar texto-cinetico">Comidas típicas</h2>
-    <p class="intro revelar">Yuca, plátano, arroz, charque y pescado de río: así sabe la Amazonía. Toca una tarjeta para ver cómo se prepara.</p>
-    <div class="tarjetas">
-      <article class="tarjeta revelar" tabindex="0">
-        <figure class="foto" data-label="Majao"><img src="assets/fotos/majao.jpg" alt="Majao" onerror="this.remove()"></figure>
-        <div class="cara"><h3>Majao</h3><p class="ing"><b>Ingredientes:</b> arroz, charque, cebolla, tomate, urucú, huevo y plátano.</p></div>
-        <div class="cara atras"><h3>Preparación</h3><p>Se fríe el charque desmenuzado con cebolla, tomate y urucú, se añade el arroz y se cocina con agua hasta que quede graneado. Se sirve con huevo frito y plátano frito.</p></div>
-      </article>
-      <article class="tarjeta revelar" tabindex="0">
-        <figure class="foto" data-label="Locro"><img src="assets/fotos/locro.jpg" alt="Locro de gallina" onerror="this.remove()"></figure>
-        <div class="cara"><h3>Locro de gallina</h3><p class="ing"><b>Ingredientes:</b> gallina criolla, arroz, yuca, cebolla y cilantro.</p></div>
-        <div class="cara atras"><h3>Preparación</h3><p>Se hierve la gallina en presas, luego se agregan el arroz y la yuca hasta que la sopa espese. Su primo, el locro carretero, lleva charque y chivé.</p></div>
-      </article>
-      <article class="tarjeta revelar" tabindex="0">
-        <figure class="foto" data-label="Masaco"><img src="assets/fotos/masaco.jpg" alt="Masaco" onerror="this.remove()"></figure>
-        <div class="cara"><h3>Masaco</h3><p class="ing"><b>Ingredientes:</b> yuca o plátano verde, queso, manteca y sal.</p></div>
-        <div class="cara atras"><h3>Preparación</h3><p>La yuca o el plátano se cocinan o fríen y se machacan en tacú con queso hasta formar una masa. Se come con café por la mañana.</p></div>
-      </article>
-      <article class="tarjeta revelar" tabindex="0">
-        <figure class="foto" data-label="Surubí"><img src="assets/fotos/surubi.jpg" alt="Surubí" onerror="this.remove()"></figure>
-        <div class="cara"><h3>Surubí</h3><p class="ing"><b>Ingredientes:</b> surubí del río, tomate, cebolla, ají, limón y yuca.</p></div>
-        <div class="cara atras"><h3>Preparación</h3><p>Sudado: el pescado en trozos se cocina tapado sobre una cama de tomate, cebolla y ají. También se prepara al horno. Se acompaña con yuca y arroz.</p></div>
-      </article>
-    </div>
-    <p class="revelar extra">Y para acompañar: cuñapé, pan de arroz, chicha de maíz o de yuca, jugo de <b>asaí</b> o <b>copoazú</b>, y la infaltable <b>castaña</b>.</p>
-    <div class="receta revelar"><h3>Así lo preparamos en mi casa</h3><p class="completar">[Paso a paso del plato que elijas, contado por tu familia. Si es distinto a la receta de arriba, corrígela.]</p></div>
-  </div>
-</section>
-
-<section id="tradiciones" class="seccion verde">
-  <div class="contenedor">
-    <p class="num revelar">04</p>
-    <h2 class="revelar texto-cinetico">Danzas y tradiciones</h2>
-    <div class="dos-col">
-      <div class="revelar">
-        <h3>💃 El taquirari</h3>
-        <p>Es el ritmo y el baile más característico de Pando y del oriente boliviano. Se baila en pareja, frente a frente, con pasos saltados y alegres. Sus letras suelen ser románticas.</p>
-        <h3 class="mt">👗 Vestimenta típica</h3>
-        <p><b>Ella:</b> tipoy, un vestido largo y sin mangas, con flores de colores en el cabello.<br><b>Él:</b> camisa blanca, pantalón hasta el tobillo, sombrero de saó y pañoleta al cuello.</p>
-        <p class="completar">[Otras danzas que se bailan en tu colegio o en el carnaval, según tu entrevista.]</p>
-      </div>
-      <figure class="foto revelar inclinar" data-label="Danza o desfile"><img src="assets/fotos/fiesta.jpg" alt="Danza típica en Cobija" onerror="this.remove()"></figure>
-    </div>
-    <h3 class="revelar mt">Calendario festivo</h3>
-    <div class="fechas">
-      <div class="fecha revelar"><b>FEB</b><span>Carnaval y aniversario de Cobija (9 de febrero)</span></div>
-      <div class="fecha revelar"><b>24 SEP</b><span>Aniversario de Pando: desfiles, ferias y música</span></div>
-      <div class="fecha revelar"><b>11 OCT</b><span>Recuerdo de la Batalla de Bahía</span></div>
-      <div class="fecha revelar"><b>OCT</b><span>Fiesta patronal de Nuestra Señora del Pilar</span></div>
+<!-- 05 LUGARES: galería horizontal -->
+<section class="sec lugares" id="lugares">
+  <div class="sec-cab"><span class="sec-num">05</span><h2 class="titulo-sec">Lugares<br><em>turísticos</em></h2></div>
+  <div class="l-marco">
+    <div class="l-pista">
+      <article class="lugar" data-cursor="Ver"><figure class="ph" data-label="Puente de la Amistad"><img data-foto="puente" alt="Puente de la Amistad" onerror="this.remove()"></figure><div class="l-info"><span class="chip">Histórico</span><h3>Puente de la Amistad</h3><p>Cruza el río Acre y une Cobija con Brasil. <span class="completar">[tu frase]</span></p></div></article>
+      <article class="lugar" data-cursor="Ver"><figure class="ph" data-label="Monumento Batalla de Bahía"><img data-foto="monumento-bahia" alt="Monumento a los héroes de Bahía" onerror="this.remove()"></figure><div class="l-info"><span class="chip">Monumento</span><h3>Héroes de Bahía</h3><p>Recuerda a los defensores de 1902. <span class="completar">[tu frase]</span></p></div></article>
+      <article class="lugar" data-cursor="Ver"><figure class="ph" data-label="Monumento a la Carretera"><img data-foto="carreton" alt="Monumento al Esfuerzo de la Carretera" onerror="this.remove()"></figure><div class="l-info"><span class="chip">Monumento</span><h3>Esfuerzo de la Carretera</h3><p>Con su carretón histórico. <span class="completar">[tu frase]</span></p></div></article>
+      <article class="lugar" data-cursor="Ver"><figure class="ph" data-label="Iglesia Nuestra Señora del Pilar"><img data-foto="plaza" alt="Altar de la iglesia Nuestra Señora del Pilar" onerror="this.remove()"></figure><div class="l-info"><span class="chip">Plaza e iglesia</span><h3>Nuestra Señora del Pilar</h3><p>La iglesia frente a la plaza principal, corazón de la fe cobijeña. <span class="completar">[tu frase]</span></p></div></article>
+      <article class="lugar" data-cursor="Ver"><figure class="ph" data-label="Parque Piñata"><img data-foto="pinata" alt="Parque Piñata" onerror="this.remove()"></figure><div class="l-info"><span class="chip">Recreativo</span><h3>Plaza Judicial y Parque Piñata</h3><p><span class="completar">[tu frase]</span></p></div></article>
+      <article class="lugar" data-cursor="Ver"><figure class="ph" data-label="Río Acre"><img data-foto="rio" alt="Río Acre" onerror="this.remove()"></figure><div class="l-info"><span class="chip">Natural</span><h3>Río Acre</h3><p>Paseos en bote y atardeceres de frontera. <span class="completar">[tu frase]</span></p></div></article>
+      <article class="lugar" data-cursor="Ver"><figure class="ph" data-label="Lago Bay · Manuripi"><img data-foto="lago-bay" alt="Lago Bay" onerror="this.remove()"></figure><div class="l-info"><span class="chip">Natural · a ~111 km</span><h3>Lago Bay y Manuripi</h3><p>Aguas cristalinas para ver peces, pesca deportiva, caimanes, aves y bufeos.</p></div></article>
     </div>
   </div>
 </section>
 
-<section id="lugares" class="seccion">
-  <div class="contenedor">
-    <p class="num revelar">05</p>
-    <h2 class="revelar texto-cinetico">Lugares turísticos</h2>
-    <p class="intro revelar">Desliza para recorrerlos →</p>
-  </div>
-  <div class="carrusel-marco">
-    <button class="flecha izq" aria-label="Anterior">‹</button>
-    <div class="carrusel" id="carrusel" tabindex="0">
-      <article class="lugar"><figure class="foto" data-label="Puente de la Amistad"><img src="assets/fotos/puente.jpg" alt="Puente de la Amistad" onerror="this.remove()"></figure><div><span class="tipo">Histórico</span><h3>Puente Internacional de la Amistad</h3><p>Cruza el río Acre y une Cobija con Brasil. <span class="completar">[tu frase]</span></p></div></article>
-      <article class="lugar"><figure class="foto" data-label="Monumento Batalla de Bahía"><img src="assets/fotos/monumento-bahia.jpg" alt="Monumento a los héroes de Bahía" onerror="this.remove()"></figure><div><span class="tipo">Monumento</span><h3>Héroes de la Batalla de Bahía</h3><p>Recuerda a los defensores de 1902. <span class="completar">[tu frase]</span></p></div></article>
-      <article class="lugar"><figure class="foto" data-label="Monumento a la Carretera"><img src="assets/fotos/carreton.jpg" alt="Monumento al Esfuerzo de la Carretera" onerror="this.remove()"></figure><div><span class="tipo">Monumento</span><h3>Esfuerzo de la Carretera</h3><p>Con su carretón histórico. <span class="completar">[tu frase]</span></p></div></article>
-      <article class="lugar"><figure class="foto" data-label="Plaza e iglesia"><img src="assets/fotos/plaza.jpg" alt="Plaza principal" onerror="this.remove()"></figure><div><span class="tipo">Plaza e iglesia</span><h3>Plaza principal e iglesia</h3><p><span class="completar">[tu frase]</span></p></div></article>
-      <article class="lugar"><figure class="foto" data-label="Parque Piñata"><img src="assets/fotos/pinata.jpg" alt="Parque Piñata" onerror="this.remove()"></figure><div><span class="tipo">Recreativo</span><h3>Plaza Judicial y Parque Piñata</h3><p><span class="completar">[tu frase]</span></p></div></article>
-      <article class="lugar"><figure class="foto" data-label="Río Acre"><img src="assets/fotos/rio.jpg" alt="Río Acre" onerror="this.remove()"></figure><div><span class="tipo">Natural</span><h3>Río Acre</h3><p>Paseos en bote y atardeceres de frontera. <span class="completar">[tu frase]</span></p></div></article>
-      <article class="lugar"><figure class="foto" data-label="Lago Bay · Manuripi"><img src="assets/fotos/lago-bay.jpg" alt="Lago Bay" onerror="this.remove()"></figure><div><span class="tipo">Natural · a ~111 km</span><h3>Lago Bay y reserva Manuripi</h3><p>Aguas cristalinas para ver peces, pesca deportiva, caimanes, aves y bufeos.</p></div></article>
-    </div>
-    <button class="flecha der" aria-label="Siguiente">›</button>
-  </div>
-</section>
-
-<section id="economia" class="seccion oscura">
-  <div class="contenedor">
-    <p class="num revelar">06</p>
-    <h2 class="revelar texto-cinetico">Actividades económicas</h2>
-    <div class="etapas">
-      <div class="etapa revelar"><span>Ayer</span><h3>Goma y oro</h3><p>La fiebre del caucho dio origen a la ciudad, y después llegó el oro de los ríos.</p></div>
-      <div class="etapa revelar destacada"><span>Hoy</span><h3>Castaña amazónica</h3><p>Bolivia es el primer exportador mundial de castaña desde los años 90, y Pando es una de sus principales zonas productoras. Para muchas familias del campo, representa más de la mitad de sus ingresos anuales.</p></div>
-      <div class="etapa revelar"><span>Siempre</span><h3>Comercio de frontera</h3><p>Como estamos junto a Brasil, el comercio se vive todos los días.</p></div>
-    </div>
-    <h3 class="revelar mt">Actividades de la población</h3>
-    <div class="chips revelar"><span>🛒 Comercio</span><span>🌰 Recolección de castaña</span><span>🌱 Agricultura</span><span>🐄 Ganadería</span><span>🎣 Pesca</span><span>🛶 Turismo</span></div>
-    <h3 class="revelar mt">Productos característicos</h3>
-    <div class="chips oro revelar"><span>Castaña</span><span>Asaí</span><span>Copoazú</span><span>Cacao silvestre</span><span>Pescado amazónico</span></div>
-    <p class="completar revelar mt">[¿A qué se dedica tu familia o tu barrio? Una o dos frases.]</p>
+<!-- 06 ECONOMÍA -->
+<section class="sec" id="economia">
+  <div class="sec-cab"><span class="sec-num">06</span><h2 class="titulo-sec">Actividades<br><em>económicas</em></h2></div>
+  <div class="bento">
+    <article class="caja c-castana">
+      <p class="eti">Hoy</p>
+      <p class="mega">N.º <span data-n="1">1</span></p>
+      <h3>Bolivia es el primer exportador mundial de castaña</h3>
+      <p>Lo es desde los años 90, y Pando es una de sus principales zonas productoras. Para muchas familias del campo, la castaña es más de la mitad de sus ingresos anuales.</p>
+    </article>
+    <article class="caja"><p class="eti">Ayer</p><h3>Goma y oro</h3><p>La fiebre del caucho dio origen a la ciudad, y después llegó el oro de los ríos.</p></article>
+    <article class="caja"><p class="eti">Siempre</p><h3>Comercio de frontera</h3><p>Como estamos junto a Brasil, el comercio se vive todos los días.</p></article>
+    <article class="caja c-ancha">
+      <p class="eti">Actividades de la población</p>
+      <div class="chips"><span>Comercio</span><span>Recolección de castaña</span><span>Agricultura</span><span>Ganadería</span><span>Pesca</span><span>Turismo</span></div>
+      <p class="eti mt">Productos característicos</p>
+      <div class="chips acento"><span>Castaña</span><span>Asaí</span><span>Copoazú</span><span>Cacao silvestre</span><span>Pescado amazónico</span></div>
+      <p class="completar mt">[¿A qué se dedica tu familia o tu barrio? Una o dos frases.]</p>
+    </article>
   </div>
 </section>
 
-<section id="personajes" class="seccion">
-  <div class="contenedor">
-    <p class="num revelar">07</p>
-    <h2 class="revelar texto-cinetico">Personajes y cultura local</h2>
-    <div class="personas">
-      <div class="persona revelar"><b>Hnos. Adriázola</b><span>Pioneros que fundaron Bahía en 1896.</span></div>
-      <div class="persona revelar"><b>Nicolás Suárez</b><span>Empresario de la goma que participó en la defensa de Bahía.</span></div>
-      <div class="persona revelar"><b>Bruno Racua</b><span>Flechero tacana, héroe de la Batalla de Bahía.</span></div>
-      <div class="persona revelar"><b>José Manuel Pando</b><span>Expresidente de Bolivia, de quien el departamento toma su nombre.</span></div>
-      <div class="persona revelar"><b class="completar">[Personaje actual]</b><span class="completar">[Un artesano, músico o deportista de Cobija.]</span></div>
-    </div>
-    <div class="leyenda revelar"><h3>🌙 Leyenda o relato popular</h3><p class="completar">[La historia que te cuente tu entrevistado. Pregúntale por relatos del río, del bufeo o de la selva.]</p></div>
+<!-- 07 PERSONAJES -->
+<section class="sec" id="personajes">
+  <div class="sec-cab"><span class="sec-num">07</span><h2 class="titulo-sec">Personajes<br><em>y cultura local</em></h2></div>
+  <ul class="personas">
+    <li><span class="p-ini">LA</span><h3>Hnos. Adriázola</h3><p>Pioneros que fundaron Bahía en 1896.</p></li>
+    <li><span class="p-ini">NS</span><h3>Nicolás Suárez</h3><p>Empresario de la goma que participó en la defensa de Bahía.</p></li>
+    <li><span class="p-ini">BR</span><h3>Bruno Racua</h3><p>Flechero tacana, héroe de la Batalla de Bahía.</p></li>
+    <li><span class="p-ini">JP</span><h3>José Manuel Pando</h3><p>Expresidente de Bolivia, de quien el departamento toma su nombre.</p></li>
+    <li class="nuevo"><span class="p-ini">★</span><h3 class="completar">[Personaje actual]</h3><p class="completar">[Un artesano, músico o deportista de Cobija.]</p></li>
+  </ul>
+  <article class="caja leyenda"><p class="eti">Leyenda o relato popular</p><p class="completar">[La historia que te cuente tu entrevistado. Pregúntale por relatos del río, del bufeo o de la selva.]</p></article>
+</section>
+
+<!-- ENTREVISTAS: formato chat -->
+<section class="sec" id="entrevistas">
+  <div class="sec-cab"><span class="sec-num">✦</span><h2 class="titulo-sec">Entre<em>vistas</em></h2></div>
+  <div class="chat">
+    <div class="chat-cab"><figure class="ph circulo mini" data-label=""><img data-foto="entrevistado" alt="Entrevistado" onerror="this.remove()"></figure><p><b>[Nombre]</b><span>[edad] · [relación contigo]</span></p></div>
+    <p class="msg yo">¿Cómo era Cobija antes?</p>
+    <p class="msg el completar">[Respuesta]</p>
+    <p class="msg yo">¿Qué comida típica prepara y cómo?</p>
+    <p class="msg el completar">[Respuesta]</p>
+    <p class="msg yo">¿Qué fiestas, danzas o costumbres se mantienen?</p>
+    <p class="msg el completar">[Respuesta]</p>
+    <p class="msg yo">¿Conoce alguna leyenda de la región?</p>
+    <p class="msg el completar">[Respuesta]</p>
   </div>
 </section>
 
-<section id="entrevistas" class="seccion verde">
-  <div class="contenedor">
-    <h2 class="revelar texto-cinetico">Entrevistas</h2>
-    <div class="entrevista revelar">
-      <figure class="foto redonda chica" data-label="Foto"><img src="assets/fotos/entrevistado.jpg" alt="Entrevistado" onerror="this.remove()"></figure>
-      <p class="quien"><b>[Nombre]</b> · [edad] · [relación contigo]</p>
-      <details open><summary>¿Cómo era Cobija antes?</summary><p class="completar">[Respuesta]</p></details>
-      <details><summary>¿Qué comida típica prepara y cómo?</summary><p class="completar">[Respuesta]</p></details>
-      <details><summary>¿Qué fiestas, danzas o costumbres se mantienen?</summary><p class="completar">[Respuesta]</p></details>
-      <details><summary>¿Conoce alguna leyenda de la región?</summary><p class="completar">[Respuesta]</p></details>
-    </div>
-  </div>
+<!-- 08 GALERÍA -->
+<section class="sec" id="galeria">
+  <div class="sec-cab"><span class="sec-num">08</span><h2 class="titulo-sec">Galería<br><em>fotográfica</em></h2></div>
+  <div class="galeria" id="galeria-grid"></div>
 </section>
 
-<section id="galeria" class="seccion">
-  <div class="contenedor">
-    <p class="num revelar">08</p>
-    <h2 class="revelar texto-cinetico">Galería fotográfica</h2>
-    <div class="galeria" id="galeria-grid"></div>
-  </div>
+<!-- VIDEO -->
+<section class="sec video" id="video">
+  <div class="v-texto"><span class="sec-num">▶</span><h2 class="titulo-sec">Mi vlog<br><em>de Cobija</em></h2><p class="lead">Un recorrido de dos minutos, en formato vertical.</p></div>
+  <div class="telefono"><video src="assets/video/vlog-cobija.mp4" controls playsinline preload="metadata"></video></div>
 </section>
 
-<section id="video" class="seccion oscura">
-  <div class="contenedor centro">
-    <h2 class="revelar texto-cinetico">Mi vlog de Cobija</h2>
-    <div class="telefono revelar"><video src="assets/video/vlog-cobija.mp4" controls playsinline preload="metadata"></video></div>
-  </div>
-</section>
-
-<section id="visitas" class="seccion verde">
-  <div class="contenedor centro">
-    <h2 class="revelar texto-cinetico">Libro de visitas</h2>
-    <p class="intro revelar">¿Conoces Cobija o te gustaría visitarla? Déjame un mensaje.</p>
-    <div class="libro revelar" id="libro"></div>
-  </div>
+<!-- LIBRO DE VISITAS -->
+<section class="sec" id="visitas">
+  <div class="sec-cab"><span class="sec-num">✍</span><h2 class="titulo-sec">Libro<br><em>de visitas</em></h2></div>
+  <p class="lead">¿Conoces Cobija o te gustaría visitarla? Déjame un mensaje.</p>
+  <div class="libro" id="libro"></div>
 </section>
 
 </main>
 
 <footer class="pie">
-  <p><b>Mi pueblo, mi identidad y mi cultura</b> · Cobija, la Perla del Acre</p>
-  <p>Práctica "Conociendo mi pueblo" · Sociología de la Comunicación · Comunicación Social</p>
-  <p>Autor: <span class="autor">[Tu nombre]</span> · Fotografías propias del autor.</p>
-  <p class="fuentes">Fuentes: Hispanopedia "Cobija (Bolivia)"; eju.tv "Septiembre marca el mes aniversario de Pando" y "Lago Bay: paraíso acuático"; Fundación ANDES "El 11 de Octubre"; Educa.com.bo "Vestimenta típica de Pando"; Ministerio de Desarrollo Productivo "Destino Norte Amazónico"; entrevistas propias.</p>
-  <a href="#inicio" class="subir">↑ Volver arriba</a>
+  <p class="pie-gigante" aria-hidden="true">Cobija</p>
+  <div class="pie-cols">
+    <div><b>Mi pueblo, mi identidad y mi cultura</b><p>Cobija, la Perla del Acre</p></div>
+    <div><b>Práctica "Conociendo mi pueblo"</b><p>Sociología de la Comunicación · Comunicación Social</p><p>Autor: <span class="autor">[Tu nombre]</span> · Fotografías propias</p></div>
+    <div><b>Fuentes</b><p>Hispanopedia "Cobija (Bolivia)"; eju.tv "Septiembre marca el mes aniversario de Pando" y "Lago Bay: paraíso acuático"; Fundación ANDES "El 11 de Octubre"; Educa.com.bo "Vestimenta típica de Pando"; Min. de Desarrollo Productivo "Destino Norte Amazónico"; entrevistas propias.</p></div>
+  </div>
+  <a href="#inicio" class="arriba" data-cursor="Subir">↑ Volver arriba</a>
 </footer>
 
 <div class="visor" id="visor" hidden role="dialog" aria-label="Foto ampliada"><button aria-label="Cerrar">×</button><img alt=""><p></p></div>
 
+<script src="assets/js/vendor/gsap.min.js"></script>
+<script src="assets/js/vendor/ScrollTrigger.min.js"></script>
+<script src="assets/js/vendor/SplitText.min.js"></script>
+<script src="assets/js/vendor/lenis.min.js"></script>
 <script src="assets/js/config.js"></script>
 <script src="assets/js/sonido.js"></script>
 <script src="assets/js/main.js"></script>
