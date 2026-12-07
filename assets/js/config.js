@@ -12,7 +12,7 @@ const CONFIG = {
 // 2) Escribe aquí su nombre EXACTO, entre comillas, igual como se subió (ej. 'IMG_2023.jpg').
 // Si dejas '' (vacío), se muestra el recuadro con el texto de qué foto va ahí.
 const FOTOS = {
-  yo:              '',             // Presentación: tu foto (círculo)
+  yo:              'yo.jpg',           // Presentación: tu foto (círculo)
   ciudad:          'ciudad.jpg',   // Presentación: vista de la ciudad
   majao:           'majao.jpg',    // Comidas 01
   locro:           'locro.jpg',    // Comidas 02 (locro carretero)
