@@ -254,3 +254,15 @@ if (!tactil && !quieto) {
 fetch('contenido.json?v=' + Date.now(), { cache: 'no-store' })
   .then(r => (r.ok ? r.json() : {})).catch(() => ({}))
   .then(d => { window.DATOS = d || {}; arrancarSitio(); });
+
+// video: tocar la pantalla del celular = pantalla completa
+(() => {
+  const v = document.querySelector('.telefono video'); if (!v) return;
+  v.addEventListener('click', e => {
+    if (document.fullscreenElement || document.webkitFullscreenElement) return;
+    e.preventDefault();
+    const fs = v.requestFullscreen || v.webkitRequestFullscreen || v.webkitEnterFullscreen;
+    try { const r = fs && fs.call(v); if (r && r.catch) r.catch(() => {}); } catch (_) {}
+    v.play().catch(() => {});
+  });
+})();
