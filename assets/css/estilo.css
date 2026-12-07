@@ -80,7 +80,7 @@ p+p{margin-top:.8rem}
 .pill.on .eq i{animation:eq .9s ease-in-out infinite}.pill.on .eq i:nth-child(2){animation-delay:.15s}.pill.on .eq i:nth-child(3){animation-delay:.3s}.pill.on .eq i:nth-child(4){animation-delay:.45s}
 @keyframes eq{50%{height:14px}}
 .nav-menu{display:none}
-@media(max-width:1080px){
+@media(max-width:1280px){
   .nav-menu{display:flex}
   .nav-links{position:fixed;top:68px;left:0;right:0;flex-direction:column;padding:1rem;border-radius:24px;background:var(--fondo2);border:1px solid var(--vidrio-b);box-shadow:0 30px 60px rgba(0,0,0,.4);opacity:0;pointer-events:none;transform:translateY(-10px);transition:opacity .3s,transform .3s}
   .nav-links.abierto{opacity:1;pointer-events:auto;transform:none}
@@ -411,3 +411,21 @@ p+p{margin-top:.8rem}
 .musica{color:var(--suave);margin-top:1rem}
 .leyenda-base{color:var(--suave);margin-top:.4rem}
 .leyenda h3{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(1.8rem,3vw,2.4rem);color:var(--oro);margin-top:.4rem}
+
+/* menú visible y numerado (exposición) */
+.nav{background:rgba(4,20,12,.92);border:1.5px solid rgba(168,224,99,.55);box-shadow:0 10px 30px rgba(0,0,0,.45)}
+.nav.oculta{transform:translateX(-50%)}
+.nav-logo{color:#f3efe2}
+.nav-links a{display:flex;align-items:center;gap:.4rem;color:#f3efe2;font-weight:600;padding:.45rem .65rem}
+.nav-links a b{display:inline-grid;place-items:center;min-width:1.35rem;height:1.35rem;border-radius:999px;background:rgba(168,224,99,.18);color:var(--lima);font-size:.72rem;font-weight:800}
+.nav-links a:hover,.nav-links a.activo{background:var(--lima);color:#04140c}
+.nav-links a:hover b,.nav-links a.activo b{background:#04140c;color:var(--lima)}
+.nav .pill{color:#f3efe2;border-color:rgba(243,239,226,.25);background:rgba(255,255,255,.06)}
+.nav .pill.on{background:var(--lima);color:#04140c}
+.nav-menu.pill.icono{width:auto;padding:0 1rem;gap:.35rem;background:var(--lima);color:#04140c;border-color:var(--lima);font-weight:800}
+.txt-menu{font-size:.85rem}
+@media(max-width:1280px){
+  .nav-links{background:#04140c;border:1.5px solid rgba(168,224,99,.5);max-height:calc(100dvh - 90px);overflow-y:auto;gap:.15rem}
+  .nav-links a{font-size:1.15rem;color:#f3efe2;padding:.55rem .9rem}
+  .nav-links a b{min-width:1.8rem;height:1.8rem;font-size:.9rem}
+}

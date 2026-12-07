@@ -51,9 +51,9 @@ btnTema.addEventListener('click', () => {
 const links = $('#nav-links'), btnMenu = $('#btn-menu'), nav = $('#nav');
 btnMenu.addEventListener('click', () => {
   const ab = links.classList.toggle('abierto');
-  btnMenu.setAttribute('aria-expanded', ab); btnMenu.textContent = ab ? '×' : '☰';
+  btnMenu.setAttribute('aria-expanded', ab); btnMenu.innerHTML = ab ? '× <span class="txt-menu">Cerrar</span>' : '☰ <span class="txt-menu">Menú</span>';
 });
-$$('a', links).forEach(a => a.addEventListener('click', () => { links.classList.remove('abierto'); btnMenu.setAttribute('aria-expanded', false); btnMenu.textContent = '☰'; }));
+$$('a', links).forEach(a => a.addEventListener('click', () => { links.classList.remove('abierto'); btnMenu.setAttribute('aria-expanded', false); btnMenu.innerHTML = '☰ <span class="txt-menu">Menú</span>'; }));
 
 /* ---------- sonido ---------- */
 const btnSon = $('#btn-sonido');
