@@ -429,3 +429,16 @@ p+p{margin-top:.8rem}
   .nav-links a{font-size:1.15rem;color:#f3efe2;padding:.55rem .9rem}
   .nav-links a b{min-width:1.8rem;height:1.8rem;font-size:.9rem}
 }
+
+/* ajustes exposición */
+::selection{background:rgba(168,224,99,.28);color:inherit}
+.c-ficha{display:flex;flex-direction:column}
+.c-ficha .ficha{flex:1;display:flex;flex-direction:column;justify-content:space-around}
+.c-ficha .ficha dt{font-size:1rem}.c-ficha .ficha dd{font-size:1.15rem;line-height:1.4}
+.lead.voz{max-width:46rem;margin:-1rem 0 2.2rem;font-size:clamp(1.05rem,1.6vw,1.3rem);color:var(--suave);font-style:italic}
+@media(min-width:901px){
+  #pueblo .c-foto{grid-row:span 3}
+  #pueblo .c-foto .ph{position:relative;min-height:0}
+  #pueblo .c-foto .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  #pueblo .c-ficha .ficha{justify-content:flex-start}
+}
