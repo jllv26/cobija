@@ -15,6 +15,8 @@ const tomar = ruta => ruta.split('.').reduce((o, k) => (o && o[k] != null ? o[k]
 const limpia = v => (typeof v === 'string' ? v.trim() : '');
 const rutaFoto = k => { const v = limpia((D.fotos || {})[k]); return v ? v.replace(/^\/+/, '') : ''; };
 $$('img[data-foto]').forEach(i => { const r = rutaFoto(i.dataset.foto); if (r) i.src = r; else i.remove(); });
+$$('.ph img').forEach(i => i.addEventListener('error', () => i.closest('.ph') && i.closest('.ph').classList.add('sin-foto')));
+$$('.ph').forEach(f => { if (!f.querySelector('img')) f.classList.add('sin-foto'); });
 $$('.plato[data-foto]').forEach(p => { p.dataset.img = rutaFoto(p.dataset.foto); });
 $$('[data-campo]').forEach(el => {
   const v = limpia(tomar(el.dataset.campo));
@@ -76,7 +78,7 @@ const libro = $('#libro');
 if (cfg.libroVisitas) {
   const fr = document.createElement('iframe'); fr.src = cfg.libroVisitas; fr.loading = 'lazy'; fr.title = 'Libro de visitas';
   libro.appendChild(fr);
-} else libro.innerHTML = '<p class="vacia">Aquí aparecerá el formulario del libro de visitas.</p>';
+} else { const sv = $('#visitas'); if (sv) sv.hidden = true; $$('a[href="#visitas"]').forEach(a => { (a.closest('li') || a).hidden = true; }); }
 
 /* ---------- foco de luz en las cajas ---------- */
 $$('.caja').forEach(c => c.addEventListener('pointermove', e => {

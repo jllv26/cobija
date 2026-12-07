@@ -20,6 +20,7 @@ DISPOSICIÓN: bento grids, scroll horizontal fijado, índice editorial, chat, pi
   --vidrio:rgba(255,255,255,.55); --vidrio-b:rgba(12,26,20,.1);
 }
 *{box-sizing:border-box;margin:0;padding:0;min-width:0}
+[hidden]{display:none!important}
 html{scroll-padding-top:90px;overflow-x:clip}
 html.lenis,html.lenis body{height:auto}
 .lenis.lenis-smooth{scroll-behavior:auto!important}
@@ -358,3 +359,40 @@ p+p{margin-top:.8rem}
 }
 @media (max-width:560px){.galeria{columns:2;column-gap:10px}.galeria figure{margin-bottom:10px;border-radius:14px}.galeria figcaption{font-size:.75rem;padding:.5rem .6rem}}
 @media (hover:none){.galeria figcaption{transform:none}}
+
+
+/* ===== v5: detalles amazónicos ===== */
+/* iconos de Historia que se dibujan */
+.hito{position:relative}
+.hito .ico{position:absolute;top:1.6rem;right:1.6rem;width:clamp(64px,9vw,96px);height:auto;fill:none;stroke:var(--oro);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;opacity:.9}
+.hito .ico .gota,.hito .ico .fuego,.hito .ico .punto-i{fill:color-mix(in srgb,var(--rosa) 70%,transparent);stroke:var(--rosa)}
+.hito .ico path,.hito .ico circle{stroke-dasharray:400;stroke-dashoffset:0;transition:stroke-dashoffset 2.2s cubic-bezier(.6,.1,.2,1)}
+.anim .hito:not(.visto) .ico path,.anim .hito:not(.visto) .ico circle{stroke-dashoffset:400}
+.hito::after{content:"";position:absolute;inset:auto 0 0 0;height:4px;border-radius:0 0 var(--r) var(--r);background:linear-gradient(90deg,var(--lima),var(--oro),var(--asai));opacity:.7}
+
+/* recuadros sin foto: ilustración de selva en vez de un bloque vacío */
+.ph.sin-foto{background:
+  radial-gradient(120% 90% at 20% 110%,color-mix(in srgb,var(--oro) 28%,transparent),transparent 60%),
+  linear-gradient(160deg,#0f3d24,#0a2416 60%,#2a1a0c)}
+.ph.sin-foto::after{content:"";inset:-10% -20% auto auto;top:-8%;right:-25%;width:95%;height:auto;aspect-ratio:1.6;border:0;border-radius:0;opacity:.55;
+  background:url("../img/fronda.svg") center/contain no-repeat;transform:rotate(-24deg)}
+.ph.sin-foto::before{content:"📷  " attr(data-label);left:1rem;right:1rem;bottom:1rem;color:#eef5e6;opacity:.85;line-height:1.4}
+[data-tema="claro"] .ph.sin-foto::before{color:#eef5e6}
+
+/* personajes con emblema de hoja */
+.p-ini{border-radius:4px 50% 4px 50%;background:linear-gradient(135deg,var(--lima),var(--oro) 70%,var(--asai));box-shadow:0 8px 24px color-mix(in srgb,var(--lima) 25%,transparent);transition:transform .5s cubic-bezier(.2,.7,.1,1)}
+.personas li:hover .p-ini{transform:rotate(-12deg) scale(1.08)}
+
+/* dosel: sombras de hojas grandes que cubren la página */
+.dosel{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+.dosel i{position:absolute;width:min(70vw,900px);aspect-ratio:1.6;background:url("../img/fronda.svg") center/contain no-repeat;filter:blur(6px) brightness(0);opacity:.35;animation:mecer 12s ease-in-out infinite alternate}
+.dosel i:nth-child(1){top:-14%;left:-22%;transform:rotate(24deg)}
+.dosel i:nth-child(2){top:-10%;right:-26%;transform:scaleX(-1) rotate(20deg);animation-duration:15s}
+[data-tema="claro"] .dosel i{opacity:.12}
+@media (max-width:800px){.dosel i{width:110vw}.dosel i:nth-child(1){top:-8%;left:-50%}.dosel i:nth-child(2){top:-6%;right:-55%}}
+
+/* aurora: menos atardecer, más selva y río */
+.aurora i:nth-child(4){background:#7a5a12;opacity:.7}
+.aurora i:nth-child(2){background:#3d5a1a}
+.bento.dos:not(:has(> :nth-child(2):not([hidden]))) > *{grid-column:1/-1}
+@media (min-width:561px) and (max-width:900px){.c-foto .ph{max-height:560px}}

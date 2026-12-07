@@ -66,6 +66,13 @@
     const s = document.querySelector(sel); if (s) s.before(ola());
   });
 
+  /* ---------- iconos de Historia: se dibujan al aparecer ---------- */
+  const hitos = document.querySelectorAll('.hito');
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visto'); io.unobserve(e.target); } }), { threshold: 0.35 });
+    hitos.forEach(h => io.observe(h));
+  } else hitos.forEach(h => h.classList.add('visto'));
+
   /* ---------- luciérnagas ---------- */
   if (quieto) return;
   const cv = document.createElement('canvas'); cv.className = 'luciernagas'; cv.setAttribute('aria-hidden', 'true');
