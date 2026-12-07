@@ -30,6 +30,15 @@ if (!$$('#entrevistas [data-par]').some(q => !q.hidden)) {
 }
 if (limpia(cfg.autor)) $$('.autor').forEach(el => { el.textContent = cfg.autor; });
 
+/* ---------- franjas de foto con parallax ---------- */
+if (typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined' && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  gsap.registerPlugin(ScrollTrigger);
+  $$('.banda').forEach(b => {
+    gsap.fromTo($('.banda-img', b), { yPercent: -8 }, { yPercent: 8, ease: 'none', scrollTrigger: { trigger: b, start: 'top bottom', end: 'bottom top', scrub: true } });
+    gsap.from($$('figcaption > *', b), { y: 50, opacity: 0, stagger: .12, duration: 1, ease: 'power3.out', scrollTrigger: { trigger: b, start: 'top 70%' } });
+  });
+}
+
 /* ---------- tema claro / oscuro ---------- */
 const btnTema = $('#btn-tema');
 try { const t = localStorage.getItem('cobija-tema'); if (t) root.dataset.tema = t; } catch (e) {}

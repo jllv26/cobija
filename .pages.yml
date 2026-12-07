@@ -36,6 +36,10 @@ content:
           - { name: pinata, label: "Lugares · Parque Piñata", type: image }
           - { name: rio, label: "Lugares · Río Acre", type: image }
           - { name: lago_bay, label: "Lugares · Lago Bay", type: image }
+          - { name: pesca, label: "Economía · Foto de pesca", type: image }
+          - { name: banda_atardecer, label: "Franja de foto · después de Historia", type: image }
+          - { name: banda_palmeras, label: "Franja de foto · antes de Economía", type: image }
+          - { name: banda_cielo, label: "Franja de foto · antes de la Galería", type: image }
           - { name: entrevistado, label: "Entrevista · Foto de la persona", type: image }
 
       - name: galeria
