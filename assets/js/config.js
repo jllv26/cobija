@@ -1,6 +1,6 @@
 // ===== Configuración del blog: edita solo este archivo =====
 const CONFIG = {
-  autor: '[Tu nombre]',
+  autor: 'Jimmy Luis Laruta Villarreal',
   // Enlace "embed" de tu Google Form del libro de visitas.
   // En Google Forms: Enviar > pestaña < > > copia el src del iframe y pégalo aquí.
   libroVisitas: '',
