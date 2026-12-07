@@ -130,14 +130,14 @@
   },
   "leyenda": "",
   "entrevista": {
-    "nombre": "",
-    "edad": "",
-    "relacion": "",
-    "cita_corta": "",
-    "r1": "",
-    "r2": "",
-    "r3": "",
-    "r4": ""
+    "nombre": "Alejandra",
+    "edad": "28 años",
+    "relacion": "Ciudadana de Cobija",
+    "cita_corta": "Antes Cobija era un pueblo pequeño y olvidado.",
+    "r1": "Era un pueblo pequeño, olvidado.",
+    "r2": "El majao tostado: arroz graneado con urucú, salteado con verduras, servido con huevo, plátano frito y charque.",
+    "r3": "El taquirari y las danzas de El pescador y El castañero.",
+    "r4": "La del guajojó y la del Tunchi, que es un duende."
   },
   "libro_visitas": ""
 }
