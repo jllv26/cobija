@@ -442,3 +442,14 @@ p+p{margin-top:.8rem}
   #pueblo .c-foto .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
   #pueblo .c-ficha .ficha{justify-content:flex-start}
 }
+@media(min-width:901px){
+  #economia .c-foto-eco{grid-row:span 2;display:flex;flex-direction:column}
+  #economia .c-foto-eco .ph{flex:1;max-height:none;aspect-ratio:auto;min-height:220px;position:relative}
+  #economia .c-foto-eco .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  #economia .c-ancha{grid-column:1/-1}
+  #economia .c-castana{display:flex;flex-direction:column;justify-content:center}
+}
+.lugar{transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.lugar .ph{transition:box-shadow .45s,transform .45s}
+@media(hover:hover){.lugar:hover{transform:translateY(-10px)}.lugar:hover .ph{box-shadow:0 22px 50px rgba(0,0,0,.45),0 0 0 2px var(--lima)}}
+.lugar .ph.sin-foto{background:radial-gradient(80% 70% at 30% 20%,rgba(168,224,99,.22),transparent 60%),radial-gradient(70% 60% at 80% 90%,rgba(232,169,58,.25),transparent 60%),linear-gradient(160deg,#0d3b24,#08261a)}
