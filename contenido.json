@@ -1,0 +1,87 @@
+{
+  "autor": "Jimmy Luis Laruta Villarreal",
+  "sobre_mi": "",
+  "fotos": {
+    "portada": "assets/fotos/ciudad.jpg",
+    "yo": "assets/fotos/yo.jpg",
+    "ciudad": "assets/fotos/ciudad.jpg",
+    "majao": "assets/fotos/majao.jpg",
+    "locro": "assets/fotos/locro.jpg",
+    "masaco": "",
+    "surubi": "assets/fotos/surubi.jpg",
+    "fiesta": "",
+    "puente": "",
+    "carreton": "",
+    "plaza": "assets/fotos/plaza.jpg",
+    "pinata": "",
+    "rio": "assets/fotos/rio.jpg",
+    "entrevistado": "",
+    "monumento_bahia": "",
+    "lago_bay": ""
+  },
+  "galeria": [
+    {
+      "foto": "assets/fotos/g-dron-noche.jpg",
+      "pie": "Cobija de noche, vista desde el dron"
+    },
+    {
+      "foto": "assets/fotos/g-tucan.jpg",
+      "pie": "Un tucán en la palmera, con la ciudad de fondo"
+    },
+    {
+      "foto": "assets/fotos/g-majao-tabla.jpg",
+      "pie": "Majao servido en tabla"
+    },
+    {
+      "foto": "assets/fotos/g-pescado-frito.jpg",
+      "pie": "Pescado frito con plátano y papas"
+    },
+    {
+      "foto": "assets/fotos/g-chicharron.jpg",
+      "pie": "Chicharrón con arroz, yuca y plátano"
+    },
+    {
+      "foto": "assets/fotos/g-sopa.jpg",
+      "pie": "Sopa casera con yuca"
+    },
+    {
+      "foto": "assets/fotos/g-agua-coco.jpg",
+      "pie": "Agua de coco bien fría"
+    },
+    {
+      "foto": "assets/fotos/g-platano-asado.jpg",
+      "pie": "Plátano y yuca asados a la brasa en la playa del río"
+    },
+    {
+      "foto": "assets/fotos/g-monte.jpg",
+      "pie": "Camino al monte amazónico"
+    }
+  ],
+  "lugares": {
+    "puente": "",
+    "bahia": "",
+    "carretera": "",
+    "iglesia": "",
+    "pinata": "",
+    "rio": ""
+  },
+  "comidas_receta_familia": "",
+  "danzas_otras": "",
+  "economia_familia": "",
+  "personaje_actual": {
+    "nombre": "",
+    "descripcion": ""
+  },
+  "leyenda": "",
+  "entrevista": {
+    "nombre": "",
+    "edad": "",
+    "relacion": "",
+    "cita_corta": "",
+    "r1": "",
+    "r2": "",
+    "r3": "",
+    "r4": ""
+  },
+  "libro_visitas": ""
+}

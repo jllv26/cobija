@@ -24,6 +24,7 @@
 </div>
 
 <div class="aurora" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<div class="neblina" aria-hidden="true"></div>
 <div class="grano" aria-hidden="true"></div>
 <div class="cursor" aria-hidden="true"><span class="cursor-txt"></span></div>
 <div class="barra" aria-hidden="true"></div>
@@ -52,6 +53,7 @@
 
 <!-- HERO -->
 <header class="hero" id="inicio">
+  <div class="hero-fondo" aria-hidden="true"><img data-foto="portada" alt=""></div>
   <div class="hero-meta">
     <span>Práctica · Conociendo mi pueblo</span>
     <span>Pando · Bolivia</span>
@@ -86,7 +88,7 @@
     <p>Por <b class="autor">Jimmy Luis Laruta Villarreal</b></p>
   </div>
   <p class="frase-scroll">Hola, te doy la bienvenida a <em>Cobija</em>, mi tierra: una ciudad joven, verde y de frontera, en el corazón de la Amazonía boliviana. Aquí te cuento su historia, sus sabores, sus fiestas y su gente.</p>
-  <p class="completar">[Una o dos frases tuyas: si naciste aquí y qué es lo que más te gusta de Cobija.]</p>
+  <p class="completar sobre-mi" data-campo="sobre_mi">[Una o dos frases tuyas: si naciste aquí y qué es lo que más te gusta de Cobija.]</p>
 </section>
 
 <!-- 01 PRESENTACIÓN: bento -->
@@ -132,7 +134,7 @@
       <article class="hito"><span class="anio">1906</span><h3>Refundación</h3><p>El 9 de febrero, el teniente coronel Enrique Fernández Cornejo refunda la población por orden del general José Manuel Pando.</p></article>
       <article class="hito"><span class="anio">1908</span><h3>Origen del nombre</h3><p>Recibe el nombre de <b>Cobija</b> en memoria del puerto boliviano del Pacífico perdido en la Guerra del Pacífico, y para no confundirla con el estado brasileño de Bahía.</p></article>
       <article class="hito"><span class="anio">1938</span><h3>Nace Pando</h3><p>El 24 de septiembre se crea el departamento de Pando, el más joven de Bolivia, con Cobija como capital.</p></article>
-      <article class="hito cita-hito"><p class="cita">“<span class="completar">Lo que te contó tu entrevistado sobre la Cobija de antes.</span>”</p><p class="firma">— [Nombre del entrevistado]</p></article>
+      <article class="hito cita-hito"><p class="cita">“<span class="completar" data-campo="entrevista.cita_corta" data-ocultar=".hito">Lo que te contó tu entrevistado sobre la Cobija de antes.</span>”</p><p class="firma">— <span data-campo="entrevista.nombre">[Nombre del entrevistado]</span></p></article>
     </div>
   </div>
 </section>
@@ -166,7 +168,7 @@
   <div class="flota" id="flota" aria-hidden="true"><div class="ph" data-label=""></div></div>
   <div class="bento dos">
     <article class="caja"><p class="eti">Para acompañar</p><p class="grande">Cuñapé, pan de arroz, chicha de maíz o yuca, jugo de <em>asaí</em> o <em>copoazú</em> y la infaltable <em>castaña</em>.</p></article>
-    <article class="caja"><p class="eti">Así lo preparamos en mi casa</p><p class="completar">[Paso a paso del plato que elijas, contado por tu familia. Si es distinto a la receta de arriba, corrígela.]</p></article>
+    <article class="caja"><p class="eti">Así lo preparamos en mi casa</p><p class="completar" data-campo="comidas_receta_familia" data-ocultar=".caja">[Paso a paso del plato que elijas, contado por tu familia. Si es distinto a la receta de arriba, corrígela.]</p></article>
   </div>
 </section>
 
@@ -178,7 +180,7 @@
       <p class="eti">La danza de Pando</p>
       <h3 class="enorme">Taqui<em>rari</em></h3>
       <p>Es el ritmo y el baile más característico de Pando y del oriente boliviano. Se baila en pareja, frente a frente, con pasos saltados y alegres. Sus letras suelen ser románticas.</p>
-      <p class="completar">[Otras danzas que se bailan en tu colegio o en el carnaval, según tu entrevista.]</p>
+      <p class="completar" data-campo="danzas_otras">[Otras danzas que se bailan en tu colegio o en el carnaval, según tu entrevista.]</p>
     </article>
     <article class="caja c-foto alta"><figure class="ph" data-label="Danza o desfile"><img data-foto="fiesta" alt="Danza típica en Cobija" onerror="this.remove()"></figure></article>
     <article class="caja"><p class="eti">Vestimenta · ella</p><h3>Tipoy</h3><p>Vestido largo y sin mangas, con flores de colores en el cabello.</p></article>
@@ -197,13 +199,13 @@
   <div class="sec-cab"><span class="sec-num">05</span><h2 class="titulo-sec">Lugares<br><em>turísticos</em></h2></div>
   <div class="l-marco">
     <div class="l-pista">
-      <article class="lugar" data-cursor="Ver"><figure class="ph" data-label="Puente de la Amistad"><img data-foto="puente" alt="Puente de la Amistad" onerror="this.remove()"></figure><div class="l-info"><span class="chip">Histórico</span><h3>Puente de la Amistad</h3><p>Cruza el río Acre y une Cobija con Brasil. <span class="completar">[tu frase]</span></p></div></article>
-      <article class="lugar" data-cursor="Ver"><figure class="ph" data-label="Monumento Batalla de Bahía"><img data-foto="monumento-bahia" alt="Monumento a los héroes de Bahía" onerror="this.remove()"></figure><div class="l-info"><span class="chip">Monumento</span><h3>Héroes de Bahía</h3><p>Recuerda a los defensores de 1902. <span class="completar">[tu frase]</span></p></div></article>
-      <article class="lugar" data-cursor="Ver"><figure class="ph" data-label="Monumento a la Carretera"><img data-foto="carreton" alt="Monumento al Esfuerzo de la Carretera" onerror="this.remove()"></figure><div class="l-info"><span class="chip">Monumento</span><h3>Esfuerzo de la Carretera</h3><p>Con su carretón histórico. <span class="completar">[tu frase]</span></p></div></article>
-      <article class="lugar" data-cursor="Ver"><figure class="ph" data-label="Iglesia Nuestra Señora del Pilar"><img data-foto="plaza" alt="Altar de la iglesia Nuestra Señora del Pilar" onerror="this.remove()"></figure><div class="l-info"><span class="chip">Plaza e iglesia</span><h3>Nuestra Señora del Pilar</h3><p>La iglesia frente a la plaza principal, corazón de la fe cobijeña. <span class="completar">[tu frase]</span></p></div></article>
-      <article class="lugar" data-cursor="Ver"><figure class="ph" data-label="Parque Piñata"><img data-foto="pinata" alt="Parque Piñata" onerror="this.remove()"></figure><div class="l-info"><span class="chip">Recreativo</span><h3>Plaza Judicial y Parque Piñata</h3><p><span class="completar">[tu frase]</span></p></div></article>
-      <article class="lugar" data-cursor="Ver"><figure class="ph" data-label="Río Acre"><img data-foto="rio" alt="Río Acre" onerror="this.remove()"></figure><div class="l-info"><span class="chip">Natural</span><h3>Río Acre</h3><p>Paseos en bote y atardeceres de frontera. <span class="completar">[tu frase]</span></p></div></article>
-      <article class="lugar" data-cursor="Ver"><figure class="ph" data-label="Lago Bay · Manuripi"><img data-foto="lago-bay" alt="Lago Bay" onerror="this.remove()"></figure><div class="l-info"><span class="chip">Natural · a ~111 km</span><h3>Lago Bay y Manuripi</h3><p>Aguas cristalinas para ver peces, pesca deportiva, caimanes, aves y bufeos.</p></div></article>
+      <article class="lugar" data-cursor="Ver"><figure class="ph" data-label="Puente de la Amistad"><img data-foto="puente" alt="Puente de la Amistad" onerror="this.remove()"></figure><div class="l-info"><span class="chip">Histórico</span><h3>Puente de la Amistad</h3><p>Cruza el río Acre y une Cobija con Brasil. <span class="completar" data-campo="lugares.puente">[tu frase]</span></p></div></article>
+      <article class="lugar" data-cursor="Ver"><figure class="ph" data-label="Monumento Batalla de Bahía"><img data-foto="monumento_bahia" alt="Monumento a los héroes de Bahía" onerror="this.remove()"></figure><div class="l-info"><span class="chip">Monumento</span><h3>Héroes de Bahía</h3><p>Recuerda a los defensores de 1902. <span class="completar" data-campo="lugares.bahia">[tu frase]</span></p></div></article>
+      <article class="lugar" data-cursor="Ver"><figure class="ph" data-label="Monumento a la Carretera"><img data-foto="carreton" alt="Monumento al Esfuerzo de la Carretera" onerror="this.remove()"></figure><div class="l-info"><span class="chip">Monumento</span><h3>Esfuerzo de la Carretera</h3><p>Con su carretón histórico. <span class="completar" data-campo="lugares.carretera">[tu frase]</span></p></div></article>
+      <article class="lugar" data-cursor="Ver"><figure class="ph" data-label="Iglesia Nuestra Señora del Pilar"><img data-foto="plaza" alt="Altar de la iglesia Nuestra Señora del Pilar" onerror="this.remove()"></figure><div class="l-info"><span class="chip">Plaza e iglesia</span><h3>Nuestra Señora del Pilar</h3><p>La iglesia frente a la plaza principal, corazón de la fe cobijeña. <span class="completar" data-campo="lugares.iglesia">[tu frase]</span></p></div></article>
+      <article class="lugar" data-cursor="Ver"><figure class="ph" data-label="Parque Piñata"><img data-foto="pinata" alt="Parque Piñata" onerror="this.remove()"></figure><div class="l-info"><span class="chip">Recreativo</span><h3>Plaza Judicial y Parque Piñata</h3><p><span class="completar" data-campo="lugares.pinata">[tu frase]</span></p></div></article>
+      <article class="lugar" data-cursor="Ver"><figure class="ph" data-label="Río Acre"><img data-foto="rio" alt="Río Acre" onerror="this.remove()"></figure><div class="l-info"><span class="chip">Natural</span><h3>Río Acre</h3><p>Paseos en bote y atardeceres de frontera. <span class="completar" data-campo="lugares.rio">[tu frase]</span></p></div></article>
+      <article class="lugar" data-cursor="Ver"><figure class="ph" data-label="Lago Bay · Manuripi"><img data-foto="lago_bay" alt="Lago Bay" onerror="this.remove()"></figure><div class="l-info"><span class="chip">Natural · a ~111 km</span><h3>Lago Bay y Manuripi</h3><p>Aguas cristalinas para ver peces, pesca deportiva, caimanes, aves y bufeos.</p></div></article>
     </div>
   </div>
 </section>
@@ -225,7 +227,7 @@
       <div class="chips"><span>Comercio</span><span>Recolección de castaña</span><span>Agricultura</span><span>Ganadería</span><span>Pesca</span><span>Turismo</span></div>
       <p class="eti mt">Productos característicos</p>
       <div class="chips acento"><span>Castaña</span><span>Asaí</span><span>Copoazú</span><span>Cacao silvestre</span><span>Pescado amazónico</span></div>
-      <p class="completar mt">[¿A qué se dedica tu familia o tu barrio? Una o dos frases.]</p>
+      <p class="completar mt" data-campo="economia_familia">[¿A qué se dedica tu familia o tu barrio? Una o dos frases.]</p>
     </article>
   </div>
 </section>
@@ -238,24 +240,24 @@
     <li><span class="p-ini">NS</span><h3>Nicolás Suárez</h3><p>Empresario de la goma que participó en la defensa de Bahía.</p></li>
     <li><span class="p-ini">BR</span><h3>Bruno Racua</h3><p>Flechero tacana, héroe de la Batalla de Bahía.</p></li>
     <li><span class="p-ini">JP</span><h3>José Manuel Pando</h3><p>Expresidente de Bolivia, de quien el departamento toma su nombre.</p></li>
-    <li class="nuevo"><span class="p-ini">★</span><h3 class="completar">[Personaje actual]</h3><p class="completar">[Un artesano, músico o deportista de Cobija.]</p></li>
+    <li class="nuevo"><span class="p-ini">★</span><div><h3 class="completar" data-campo="personaje_actual.nombre" data-ocultar="li">[Personaje actual]</h3><p class="completar" data-campo="personaje_actual.descripcion">[Un artesano, músico o deportista de Cobija.]</p></div></li>
   </ul>
-  <article class="caja leyenda"><p class="eti">Leyenda o relato popular</p><p class="completar">[La historia que te cuente tu entrevistado. Pregúntale por relatos del río, del bufeo o de la selva.]</p></article>
+  <article class="caja leyenda"><p class="eti">Leyenda o relato popular</p><p class="completar" data-campo="leyenda" data-ocultar=".caja">[La historia que te cuente tu entrevistado. Pregúntale por relatos del río, del bufeo o de la selva.]</p></article>
 </section>
 
 <!-- ENTREVISTAS: formato chat -->
 <section class="sec" id="entrevistas">
   <div class="sec-cab"><span class="sec-num">✦</span><h2 class="titulo-sec">Entre<em>vistas</em></h2></div>
   <div class="chat">
-    <div class="chat-cab"><figure class="ph circulo mini" data-label=""><img data-foto="entrevistado" alt="Entrevistado" onerror="this.remove()"></figure><p><b>[Nombre]</b><span>[edad] · [relación contigo]</span></p></div>
-    <p class="msg yo">¿Cómo era Cobija antes?</p>
-    <p class="msg el completar">[Respuesta]</p>
-    <p class="msg yo">¿Qué comida típica prepara y cómo?</p>
-    <p class="msg el completar">[Respuesta]</p>
-    <p class="msg yo">¿Qué fiestas, danzas o costumbres se mantienen?</p>
-    <p class="msg el completar">[Respuesta]</p>
-    <p class="msg yo">¿Conoce alguna leyenda de la región?</p>
-    <p class="msg el completar">[Respuesta]</p>
+    <div class="chat-cab"><figure class="ph circulo mini" data-label=""><img data-foto="entrevistado" alt="Entrevistado" onerror="this.remove()"></figure><p><b data-campo="entrevista.nombre">[Nombre]</b><span><span data-campo="entrevista.edad">[edad]</span> · <span data-campo="entrevista.relacion">[relación contigo]</span></span></p></div>
+    <p class="msg yo" data-par="entrevista.r1">¿Cómo era Cobija antes?</p>
+    <p class="msg el completar" data-campo="entrevista.r1">[Respuesta]</p>
+    <p class="msg yo" data-par="entrevista.r2">¿Qué comida típica prepara y cómo?</p>
+    <p class="msg el completar" data-campo="entrevista.r2">[Respuesta]</p>
+    <p class="msg yo" data-par="entrevista.r3">¿Qué fiestas, danzas o costumbres se mantienen?</p>
+    <p class="msg el completar" data-campo="entrevista.r3">[Respuesta]</p>
+    <p class="msg yo" data-par="entrevista.r4">¿Conoce alguna leyenda de la región?</p>
+    <p class="msg el completar" data-campo="entrevista.r4">[Respuesta]</p>
   </div>
 </section>
 
@@ -296,8 +298,8 @@
 <script src="assets/js/vendor/ScrollTrigger.min.js"></script>
 <script src="assets/js/vendor/SplitText.min.js"></script>
 <script src="assets/js/vendor/lenis.min.js"></script>
-<script src="assets/js/config.js"></script>
 <script src="assets/js/sonido.js"></script>
+<script src="assets/js/selva.js"></script>
 <script src="assets/js/main.js"></script>
 </body>
 </html>

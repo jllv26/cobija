@@ -1,4 +1,5 @@
-{
+// Carga primero contenido.json y después arranca el sitio.
+function arrancarSitio() {
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const root = document.documentElement;
@@ -7,13 +8,25 @@ const tactil = matchMedia('(hover: none), (pointer: coarse)').matches;
 const hayGSAP = typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined';
 const escritorio = () => innerWidth > 800;
 
-/* ---------- datos de config.js ---------- */
-const cfg = typeof CONFIG !== 'undefined' ? CONFIG : {};
-const fotosCfg = typeof FOTOS !== 'undefined' ? FOTOS : {};
-const rutaFoto = k => { const a = fotosCfg[k]; if (a === '' ) return ''; return 'assets/fotos/' + (a || k + '.jpg'); };
+/* ---------- contenido editable (contenido.json, se edita desde Pages CMS) ---------- */
+const D = window.DATOS || {};
+const cfg = { autor: D.autor, libroVisitas: D.libro_visitas };
+const tomar = ruta => ruta.split('.').reduce((o, k) => (o && o[k] != null ? o[k] : ''), D);
+const limpia = v => (typeof v === 'string' ? v.trim() : '');
+const rutaFoto = k => { const v = limpia((D.fotos || {})[k]); return v ? v.replace(/^\/+/, '') : ''; };
 $$('img[data-foto]').forEach(i => { const r = rutaFoto(i.dataset.foto); if (r) i.src = r; else i.remove(); });
 $$('.plato[data-foto]').forEach(p => { p.dataset.img = rutaFoto(p.dataset.foto); });
-if (cfg.autor && !cfg.autor.startsWith('[')) $$('.autor').forEach(el => { el.textContent = cfg.autor; });
+$$('[data-campo]').forEach(el => {
+  const v = limpia(tomar(el.dataset.campo));
+  if (v) { el.textContent = v; el.classList.remove('completar'); }
+  else { el.hidden = true; if (el.dataset.ocultar) { const c = el.closest(el.dataset.ocultar); if (c) c.hidden = true; } }
+});
+$$('[data-par]').forEach(q => { if (!limpia(tomar(q.dataset.par))) q.hidden = true; });
+if (!$$('#entrevistas [data-par]').some(q => !q.hidden)) {
+  const s = $('#entrevistas'); if (s) s.hidden = true;
+  $$('a[href="#entrevistas"]').forEach(a => { (a.closest('li') || a).hidden = true; });
+}
+if (limpia(cfg.autor)) $$('.autor').forEach(el => { el.textContent = cfg.autor; });
 
 /* ---------- tema claro / oscuro ---------- */
 const btnTema = $('#btn-tema');
@@ -42,11 +55,11 @@ document.addEventListener('click', e => { if (e.target.closest('a, summary, .gal
 
 /* ---------- galería, visor y libro de visitas ---------- */
 const grid = $('#galeria-grid'), visor = $('#visor'), vImg = $('img', visor), vTxt = $('p', visor);
-const fotos = typeof GALERIA !== 'undefined' ? GALERIA : [];
+const fotos = (D.galeria || []).filter(g => g && limpia(g.foto));
 if (fotos.length) {
-  fotos.forEach(({ archivo, pie }) => {
+  fotos.forEach(({ foto, pie = '' }) => {
     const f = document.createElement('figure'); f.tabIndex = 0; f.className = 'revelar'; f.dataset.cursor = 'Ampliar';
-    const img = document.createElement('img'); img.src = 'assets/fotos/' + archivo; img.alt = pie; img.loading = 'lazy';
+    const img = document.createElement('img'); img.src = foto.replace(/^\/+/, ''); img.alt = pie; img.loading = 'lazy';
     const cap = document.createElement('figcaption'); cap.textContent = pie;
     f.append(img, cap);
     const abrir = () => { vImg.src = img.src; vImg.alt = pie; vTxt.textContent = pie; visor.hidden = false; };
@@ -227,3 +240,6 @@ if (!tactil && !quieto) {
   $$('.plato').forEach(p => p.addEventListener('toggle', () => { if (hayGSAP && !quieto) ScrollTrigger.refresh(); }));
 }
 }
+fetch('contenido.json?v=' + Date.now(), { cache: 'no-store' })
+  .then(r => (r.ok ? r.json() : {})).catch(() => ({}))
+  .then(d => { window.DATOS = d || {}; arrancarSitio(); });

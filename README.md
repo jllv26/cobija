@@ -3,7 +3,9 @@
 Blog de la práctica "Conociendo mi pueblo" (Sociología de la Comunicación). Sitio estático para GitHub Pages: https://jllv26.github.io/cobija/
 
 ## Cómo editar
-- `assets/js/config.js`: tu nombre, el enlace del libro de visitas (Google Form) y la lista de fotos de la galería.
+- `contenido.json`: todas las fotos y textos editables (se editan con el panel de Pages CMS, ver COMO-EDITAR.md).
+- `.pages.yml`: configuración del panel de edición.
+- `assets/js/selva.js`: efectos amazónicos (hojas, luciérnagas, ondas de río).
 - `assets/fotos/`: fotos .jpg con estos nombres: yo, ciudad, majao, locro, masaco, surubi, fiesta, puente, monumento-bahia, carreton, plaza, pinata, rio, lago-bay, entrevistado.
 - `index.html`: los textos. Lo resaltado (clase `completar`) es lo que falta escribir con tus palabras.
 - `assets/video/vlog-cobija.mp4`: el video vertical.

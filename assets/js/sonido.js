@@ -1,5 +1,5 @@
 // Sonido generado en el navegador (Web Audio): sin archivos ni derechos de autor.
-// Río + aves + marimba suave, y efectos al tocar. Apagado hasta que la persona lo activa.
+// Río + aves + grillos + guacamayo + marimba suave, y efectos al tocar. Apagado hasta que la persona lo activa.
 const SONIDO = (() => {
   let ctx = null, master = null, activo = false, timers = [];
   const ESCALA = [523.25, 587.33, 659.25, 783.99, 880, 1046.5]; // pentatónica alegre
@@ -37,6 +37,18 @@ const SONIDO = (() => {
     for (let i = 0; i < veces; i++) tono(base, t + i * 0.13, 0.09, 0.05, 'sine', base * 1.5);
     timers.push(setTimeout(ave, 2500 + Math.random() * 5000));
   }
+  function grillo() {
+    if (!activo) return;
+    const t = ctx.currentTime, f = 4200 + Math.random() * 900, n = 3 + (Math.random() * 4 | 0);
+    for (let i = 0; i < n; i++) tono(f, t + i * 0.06, 0.035, 0.018, 'square');
+    timers.push(setTimeout(grillo, 700 + Math.random() * 1600));
+  }
+  function guacamayo() {
+    if (!activo) return;
+    const t = ctx.currentTime, f = 900 + Math.random() * 300;
+    tono(f, t, 0.22, 0.03, 'sawtooth', f * 0.6); tono(f * 1.1, t + 0.3, 0.18, 0.025, 'sawtooth', f * 0.7);
+    timers.push(setTimeout(guacamayo, 9000 + Math.random() * 9000));
+  }
   function marimba() {
     if (!activo) return;
     const t = ctx.currentTime;
@@ -54,7 +66,7 @@ const SONIDO = (() => {
       master.gain.cancelScheduledValues(ctx.currentTime);
       master.gain.linearRampToValueAtTime(activo ? 0.9 : 0, ctx.currentTime + 0.6);
       timers.forEach(clearTimeout); timers = [];
-      if (activo) { setTimeout(ave, 800); setTimeout(marimba, 1500); }
+      if (activo) { setTimeout(ave, 800); setTimeout(marimba, 1500); setTimeout(grillo, 300); setTimeout(guacamayo, 5000); }
       return activo;
     },
     pop() { if (activo) tono(660, ctx.currentTime, 0.12, 0.12, 'sine', 990); },

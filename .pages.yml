@@ -1,0 +1,98 @@
+media:
+  input: assets/fotos
+  output: assets/fotos
+
+content:
+  - name: blog
+    label: "Mi blog: fotos y textos"
+    type: file
+    path: contenido.json
+    format: json
+    fields:
+      - name: autor
+        label: Tu nombre
+        type: string
+      - name: sobre_mi
+        label: "Presentación: una o dos frases sobre ti"
+        type: text
+
+      - name: fotos
+        label: Fotos de cada apartado
+        description: "Toca una foto para reemplazarla, o la X para quitarla. Si queda vacía, el blog muestra un recuadro."
+        type: object
+        fields:
+          - { name: portada, label: "Portada · Foto de fondo del inicio", type: image }
+          - { name: yo, label: "Presentación · Tu foto", type: image }
+          - { name: ciudad, label: "Presentación · Vista de la ciudad", type: image }
+          - { name: majao, label: "Comidas · Majao", type: image }
+          - { name: locro, label: "Comidas · Locro carretero", type: image }
+          - { name: masaco, label: "Comidas · Masaco", type: image }
+          - { name: surubi, label: "Comidas · Pescado de río", type: image }
+          - { name: fiesta, label: "Danzas · Danza o desfile", type: image }
+          - { name: puente, label: "Lugares · Puente de la Amistad", type: image }
+          - { name: monumento_bahia, label: "Lugares · Héroes de Bahía", type: image }
+          - { name: carreton, label: "Lugares · Esfuerzo de la Carretera", type: image }
+          - { name: plaza, label: "Lugares · Iglesia y plaza", type: image }
+          - { name: pinata, label: "Lugares · Parque Piñata", type: image }
+          - { name: rio, label: "Lugares · Río Acre", type: image }
+          - { name: lago_bay, label: "Lugares · Lago Bay", type: image }
+          - { name: entrevistado, label: "Entrevista · Foto de la persona", type: image }
+
+      - name: galeria
+        label: Galería de fotos
+        description: "Agrega, quita o cambia el orden de las fotos."
+        type: object
+        list: true
+        fields:
+          - { name: foto, label: Foto, type: image }
+          - { name: pie, label: Texto debajo de la foto, type: string }
+
+      - name: lugares
+        label: "Lugares: tu frase para cada uno"
+        type: object
+        fields:
+          - { name: puente, label: Puente de la Amistad, type: text }
+          - { name: bahia, label: Héroes de Bahía, type: text }
+          - { name: carretera, label: Esfuerzo de la Carretera, type: text }
+          - { name: iglesia, label: Iglesia Nuestra Señora del Pilar, type: text }
+          - { name: pinata, label: Parque Piñata, type: text }
+          - { name: rio, label: Río Acre, type: text }
+
+      - name: comidas_receta_familia
+        label: "Comidas: así lo preparamos en mi casa"
+        type: text
+      - name: danzas_otras
+        label: "Danzas: otras danzas o costumbres"
+        type: text
+      - name: economia_familia
+        label: "Economía: ¿a qué se dedica tu familia o tu barrio?"
+        type: text
+
+      - name: personaje_actual
+        label: Personaje actual
+        type: object
+        fields:
+          - { name: nombre, label: Nombre, type: string }
+          - { name: descripcion, label: "Quién es (artesano, músico, deportista...)", type: text }
+
+      - name: leyenda
+        label: Leyenda o relato popular
+        type: text
+
+      - name: entrevista
+        label: Entrevista
+        description: "Si dejas las respuestas vacías, la sección de entrevista no se muestra."
+        type: object
+        fields:
+          - { name: nombre, label: Nombre del entrevistado, type: string }
+          - { name: edad, label: Edad, type: string }
+          - { name: relacion, label: "Relación contigo (abuela, vecino...)", type: string }
+          - { name: cita_corta, label: "Frase corta para la sección Historia", type: text }
+          - { name: r1, label: "¿Cómo era Cobija antes?", type: text }
+          - { name: r2, label: "¿Qué comida típica prepara y cómo?", type: text }
+          - { name: r3, label: "¿Qué fiestas, danzas o costumbres se mantienen?", type: text }
+          - { name: r4, label: "¿Conoce alguna leyenda de la región?", type: text }
+
+      - name: libro_visitas
+        label: "Libro de visitas: enlace embed de tu Google Form (opcional)"
+        type: string
