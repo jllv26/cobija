@@ -346,7 +346,7 @@ p+p{margin-top:.8rem}
 
 /* tarjetas con veta de hoja y borde verde selva */
 .caja{background-image:radial-gradient(120% 80% at 100% 0%,color-mix(in srgb,var(--selva) 55%,transparent),transparent 60%)}
-.hito .anio{background:linear-gradient(120deg,var(--lima),var(--oro))}
+.hito .anio{background-image:linear-gradient(120deg,var(--lima),var(--oro))}
 .barra{background:linear-gradient(90deg,var(--rio),var(--lima),var(--oro),var(--asai))}
 
 @media (prefers-reduced-motion: reduce){.hoja,.hero-fondo img,.neblina,.ola svg,.ola .o2{animation:none}}
