@@ -22,7 +22,9 @@
     "banda_atardecer": "assets/fotos/banda-atardecer.jpg",
     "banda_palmeras": "assets/fotos/banda-palmeras.jpg",
     "banda_cielo": "assets/fotos/g-cielo.jpg",
-    "patasca": "assets/fotos/patasca.jpg"
+    "patasca": "assets/fotos/patasca.jpg",
+    "racua": "assets/fotos/racua-1.jpg",
+    "junin": "assets/fotos/junin-1.jpg"
   },
   "galeria": [
     {
@@ -78,6 +80,46 @@
     {
       "foto": "assets/fotos/rio.jpg",
       "pie": "Las luces de la frontera de noche",
+      "tema": "Lugares"
+    },
+    {
+      "foto": "assets/fotos/racua-1.jpg",
+      "pie": "Monumento a Bruno Racua iluminado en rosa",
+      "tema": "Lugares"
+    },
+    {
+      "foto": "assets/fotos/racua-2.jpg",
+      "pie": "Monumento a Bruno Racua iluminado en naranja",
+      "tema": "Lugares"
+    },
+    {
+      "foto": "assets/fotos/racua-3.jpg",
+      "pie": "Monumento a Bruno Racua iluminado en verde",
+      "tema": "Lugares"
+    },
+    {
+      "foto": "assets/fotos/racua-4.jpg",
+      "pie": "Monumento a Bruno Racua iluminado en turquesa",
+      "tema": "Lugares"
+    },
+    {
+      "foto": "assets/fotos/junin-1.jpg",
+      "pie": "Paseo Junín: escalinata entre palmeras",
+      "tema": "Lugares"
+    },
+    {
+      "foto": "assets/fotos/junin-2.jpg",
+      "pie": "Paseo Junín al anochecer",
+      "tema": "Lugares"
+    },
+    {
+      "foto": "assets/fotos/junin-3.jpg",
+      "pie": "El sendero de ladrillo del Paseo Junín",
+      "tema": "Lugares"
+    },
+    {
+      "foto": "assets/fotos/junin-4.jpg",
+      "pie": "Palmeras y faroles en el Paseo Junín",
       "tema": "Lugares"
     },
     {

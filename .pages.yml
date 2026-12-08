@@ -27,6 +27,8 @@ content:
           - { name: majao, label: "Comidas · Majadito de Charque", type: image }
           - { name: locro, label: "Comidas · Majadito Aguachento", type: image }
           - { name: masaco, label: "Comidas · Masaco", type: image }
+          - { name: racua, label: "Lugares · Monumento a Bruno Racua", type: image }
+          - { name: junin, label: "Lugares · Paseo Junín", type: image }
           - { name: patasca, label: "Comidas · Patasca de res", type: image }
           - { name: surubi, label: "Comidas · Pescado de río", type: image }
           - { name: fiesta, label: "Danzas · Danza o desfile", type: image }

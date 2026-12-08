@@ -292,9 +292,11 @@ fetch('contenido.json?v=' + Date.now(), { cache: 'no-store' })
     ['Su rosetón lleva el año 1930, cuando se construyó el templo.', 'En junio de 2007 fue refaccionada con recursos de la Fundación de Acción Social Integral Mutual Pando, en la gestión del párroco Jaime Süssli Alvis, según la placa de su interior.', 'Su patrona es la Virgen del Pilar; su fiesta se celebra en octubre.'],
     ['Un espacio para ir en familia, en el centro de la ciudad.'],
     ['Es la frontera natural entre Bolivia y Brasil.', 'En la otra orilla están Brasiléia y Epitaciolândia.'],
-    ['Está en la zona de la Reserva Manuripi, en Pando.', 'Queda a unos 111 km de Cobija.']
+    ['Está en la zona de la Reserva Manuripi, en Pando.', 'Queda a unos 111 km de Cobija.'],
+    ['Representa a Bruno Racua, el flechero tacana que según la tradición lanzó la flecha incendiaria en la Batalla de Bahía (11 de octubre de 1902).', 'Está frente al edificio del Rectorado de la universidad.', 'De noche se ilumina en rosa, naranja, verde y turquesa.'],
+    ['Es un paseo peatonal con escalinata de ladrillo, rodeado de palmeras, buganvillas y faroles.', 'Es un lugar tranquilo para caminar al atardecer y tomar fotos.']
   ];
-  const MINI = { 3: ['g-campanario', 'g-roseton', 'g-cristo', 'g-altar-virgen', 'g-placa-1930'], 5: ['g-crecida-1', 'g-puente-crecida', 'g-crecida-3'] };
+  const MINI = { 7: ['racua-1', 'racua-2', 'racua-3', 'racua-4'], 8: ['junin-2', 'junin-3', 'junin-4'], 3: ['g-campanario', 'g-roseton', 'g-cristo', 'g-altar-virgen', 'g-placa-1930'], 5: ['g-crecida-1', 'g-puente-crecida', 'g-crecida-3'] };
   const foto = modal.querySelector('.fl-foto'), chip = modal.querySelector('.fl-chip'), tit = modal.querySelector('h3'),
         desc = modal.querySelector('.fl-desc'), ul = modal.querySelector('.fl-datos'), btn = modal.querySelector('.fl-cerrar');
   let ultimo = null;

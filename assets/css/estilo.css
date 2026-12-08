@@ -528,3 +528,7 @@ p+p{margin-top:.8rem}
 @media(max-width:700px){.crecida-fotos{grid-template-columns:repeat(2,1fr)}}
 .fl-datos li.fl-mini{display:grid;grid-template-columns:repeat(auto-fill,minmax(70px,1fr));gap:6px;padding:.5rem;border-left:0;background:none}
 .fl-mini img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:8px}
+.p-ini.p-foto{padding:0;overflow:hidden;background:none;border:2px solid var(--lima)}.p-ini.p-foto img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.lugar img[data-foto="racua"]{object-position:50% 30%;animation:racua-color 8s ease-in-out infinite}
+@keyframes racua-color{25%{filter:hue-rotate(60deg)}50%{filter:hue-rotate(150deg)}75%{filter:hue-rotate(240deg)}}
+@media(prefers-reduced-motion:reduce){.lugar img[data-foto="racua"]{animation:none}}
