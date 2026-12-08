@@ -195,7 +195,8 @@ if (hayGSAP && !quieto) {
       const pista = $(pis), s = $(sec);
       const dist = () => Math.max(0, pista.scrollWidth - innerWidth);
       const tw = gsap.to(pista, { x: () => -dist(), ease: 'none',
-        scrollTrigger: { trigger: s, start: 'top top', end: () => '+=' + dist(), pin: true, scrub: 1, invalidateOnRefresh: true } });
+        scrollTrigger: { trigger: s, start: 'top top', end: () => '+=' + dist(), pin: true, scrub: 1, invalidateOnRefresh: true,
+          onUpdate: st => { const b = s.querySelector('.h-prog i'); if (b) b.style.setProperty('--p', st.progress.toFixed(3)); } } });
       if (sec === '.lugares') {
         $$('.lugar .ph img', pista).forEach(img => gsap.fromTo(img, { xPercent: -8 }, { xPercent: 8, ease: 'none',
           scrollTrigger: { trigger: img.closest('.lugar'), containerAnimation: tw, start: 'left right', end: 'right left', scrub: true } }));
@@ -265,4 +266,41 @@ fetch('contenido.json?v=' + Date.now(), { cache: 'no-store' })
     try { const r = fs && fs.call(v); if (r && r.catch) r.catch(() => {}); } catch (_) {}
     v.play().catch(() => {});
   });
+})();
+
+// ventana con más información de cada lugar
+(() => {
+  const modal = document.getElementById('ficha-lugar'); if (!modal) return;
+  const DATOS = [
+    ['Une Cobija (Bolivia) con Brasiléia (Acre, Brasil).', 'Cruza el río Acre y se pasa a pie, en moto o en auto.', 'Por aquí se mueve el comercio diario entre los dos países.'],
+    ['Batalla de Bahía: 11 de octubre de 1902, en la Guerra del Acre.', 'La Columna Porvenir, formada por civiles, defendió el lugar.', 'La tradición recuerda al flechero tacana Bruno Racua.'],
+    ['El carretón tirado por bueyes recuerda cómo se llevaba la carga cuando no había buenos caminos.', 'Está junto a las letras de COBIJA, uno de los lugares favoritos para tomarse fotos.'],
+    ['Su rosetón lleva el año 1930.', 'Una placa en su interior recuerda su refacción en 2007.', 'Su patrona es la Virgen del Pilar; su fiesta se celebra en octubre.'],
+    ['Un espacio para ir en familia, en el centro de la ciudad.'],
+    ['Es la frontera natural entre Bolivia y Brasil.', 'En la otra orilla están Brasiléia y Epitaciolândia.'],
+    ['Está en la zona de la Reserva Manuripi, en Pando.', 'Queda a unos 111 km de Cobija.']
+  ];
+  const foto = modal.querySelector('.fl-foto'), chip = modal.querySelector('.fl-chip'), tit = modal.querySelector('h3'),
+        desc = modal.querySelector('.fl-desc'), ul = modal.querySelector('.fl-datos'), btn = modal.querySelector('.fl-cerrar');
+  let ultimo = null;
+  const cerrar = () => { modal.hidden = true; document.documentElement.classList.remove('sin-scroll'); if (ultimo) ultimo.focus(); };
+  document.querySelectorAll('.lugar').forEach((card, i) => {
+    card.tabIndex = 0; card.setAttribute('role', 'button');
+    const abrir = () => {
+      ultimo = card;
+      const img = card.querySelector('.ph img');
+      foto.innerHTML = img && img.getAttribute('src') ? `<img src="${img.getAttribute('src')}" alt="${img.alt}">` : '';
+      foto.hidden = !foto.innerHTML;
+      chip.textContent = card.querySelector('.chip')?.textContent || '';
+      tit.textContent = card.querySelector('h3')?.textContent || '';
+      desc.textContent = (card.querySelector('.l-info p')?.innerText || '').trim();
+      ul.innerHTML = (DATOS[i] || []).map(t => `<li>${t}</li>`).join('');
+      modal.hidden = false; document.documentElement.classList.add('sin-scroll'); btn.focus();
+    };
+    card.addEventListener('click', abrir);
+    card.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); abrir(); } });
+  });
+  btn.addEventListener('click', cerrar);
+  modal.addEventListener('click', e => { if (e.target === modal) cerrar(); });
+  addEventListener('keydown', e => { if (e.key === 'Escape' && !modal.hidden) cerrar(); });
 })();

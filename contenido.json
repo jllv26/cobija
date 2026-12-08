@@ -9,9 +9,9 @@
     "locro": "assets/fotos/locro.jpg",
     "masaco": "",
     "surubi": "assets/fotos/surubi.jpg",
-    "fiesta": "",
+    "fiesta": "assets/fotos/fiesta.jpg",
     "puente": "",
-    "carreton": "",
+    "carreton": "assets/fotos/carreton.jpg",
     "plaza": "assets/fotos/plaza.jpg",
     "pinata": "",
     "rio": "assets/fotos/rio.jpg",
@@ -111,6 +111,34 @@
     {
       "foto": "assets/fotos/g-monte.jpg",
       "pie": "Camino al monte amazónico"
+    },
+    {
+      "foto": "assets/fotos/g-letras-cobija.jpg",
+      "pie": "Las letras de Cobija junto al monumento del carretón"
+    },
+    {
+      "foto": "assets/fotos/g-tres-cabezas.jpg",
+      "pie": "Monumento de las Tres Cabezas, en una rotonda de la ciudad"
+    },
+    {
+      "foto": "assets/fotos/g-iglesia-1930.jpg",
+      "pie": "La fachada de la iglesia: su rosetón lleva el año 1930"
+    },
+    {
+      "foto": "assets/fotos/g-iglesia-lateral.jpg",
+      "pie": "La iglesia Nuestra Señora del Pilar desde la plaza"
+    },
+    {
+      "foto": "assets/fotos/g-virgen-pilar.jpg",
+      "pie": "Virgen del Pilar, patrona de Cobija"
+    },
+    {
+      "foto": "assets/fotos/g-altar-tricolor.jpg",
+      "pie": "El altar adornado con la tricolor boliviana"
+    },
+    {
+      "foto": "assets/fotos/g-sendero-palmeras.jpg",
+      "pie": "Un sendero entre palmeras y buganvillas"
     }
   ],
   "lugares": {

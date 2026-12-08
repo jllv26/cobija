@@ -130,6 +130,7 @@
 <section class="sec historia" id="historia">
   <div class="sec-cab"><span class="sec-num">02</span><h2 class="titulo-sec">Historia<br><em>y fundación</em></h2></div>
   <p class="lead voz">Antes de ser ciudad, esto fue selva, goma y batallas. Así nació mi pueblo.</p>
+  <p class="desliza" aria-hidden="true"><span>Desliza</span> <b>→</b></p>
   <div class="h-marco">
     <div class="h-pista">
       <article class="hito"><svg class="ico" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 92V40M50 58 30 42M50 50l18-16M50 70l16-10"/><path d="M50 40c-16 0-26-10-26-22 10 0 20 4 26 12 6-8 16-12 26-12 0 12-10 22-26 22z"/><path d="M62 62c0 5 3 8 3 11a3 3 0 0 1-6 0c0-3 3-6 3-11z" class="gota"/><path d="M20 92h60"/></svg><span class="anio">1896</span><h3>Nace "Bahía"</h3><p><b>Fundadores:</b> los hermanos Luciano y Santos Adriázola se establecen a orillas del Acre y llaman al lugar Bahía, en plena fiebre de la goma.</p></article>
@@ -140,6 +141,7 @@
       <article class="hito cita-hito"><p class="cita">“<span class="completar" data-campo="entrevista.cita_corta" data-ocultar=".hito">Lo que te contó tu entrevistado sobre la Cobija de antes.</span>”</p><p class="firma">— <span data-campo="entrevista.nombre">[Nombre del entrevistado]</span></p></article>
     </div>
   </div>
+  <div class="h-prog" aria-hidden="true"><i></i></div>
 </section>
 
 <figure class="banda" aria-label="Atardeceres de fuego">
@@ -208,6 +210,7 @@
 <section class="sec lugares" id="lugares">
   <div class="sec-cab"><span class="sec-num">05</span><h2 class="titulo-sec">Lugares<br><em>turísticos</em></h2></div>
   <p class="lead voz">Estos son los lugares que siempre le recomiendo a quien visita Cobija.</p>
+  <p class="desliza" aria-hidden="true"><span>Desliza</span> <b>→</b></p>
   <div class="l-marco">
     <div class="l-pista">
       <article class="lugar" data-cursor="Ver"><figure class="ph" data-label="Puente de la Amistad"><img data-foto="puente" alt="Puente de la Amistad" onerror="this.remove()"></figure><div class="l-info"><span class="chip">Histórico</span><h3>Puente de la Amistad</h3><p>Cruza el río Acre y une Cobija con Brasil. <span class="completar" data-campo="lugares.puente">[tu frase]</span></p></div></article>
@@ -219,6 +222,7 @@
       <article class="lugar" data-cursor="Ver"><figure class="ph" data-label="Lago Bay · Manuripi"><img data-foto="lago_bay" alt="Lago Bay" onerror="this.remove()"></figure><div class="l-info"><span class="chip">Natural · a ~111 km</span><h3>Lago Bay y Manuripi</h3><p>Aguas cristalinas para ver peces, pesca deportiva, caimanes, aves y bufeos.</p></div></article>
     </div>
   </div>
+  <div class="h-prog" aria-hidden="true"><i></i></div>
 </section>
 
 <figure class="banda" aria-label="Ciudad de palmeras">
@@ -317,6 +321,7 @@
   <a href="#inicio" class="arriba" data-cursor="Subir">↑ Volver arriba</a>
 </footer>
 
+<div class="ficha-lugar" id="ficha-lugar" hidden role="dialog" aria-modal="true" aria-labelledby="fl-titulo"><div class="fl-caja"><button class="fl-cerrar" aria-label="Cerrar">×</button><figure class="fl-foto"></figure><div class="fl-txt"><span class="chip fl-chip"></span><h3 id="fl-titulo"></h3><p class="fl-desc"></p><ul class="fl-datos"></ul></div></div></div>
 <div class="visor" id="visor" hidden role="dialog" aria-label="Foto ampliada"><button aria-label="Cerrar">×</button><img alt=""><p></p></div>
 
 <script src="assets/js/vendor/gsap.min.js"></script>

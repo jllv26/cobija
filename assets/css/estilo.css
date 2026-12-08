@@ -465,3 +465,29 @@ p+p{margin-top:.8rem}
 .telefono video{cursor:pointer}
 .pie-gigante{color:transparent;-webkit-text-stroke:0;background-image:linear-gradient(100deg,var(--lima),var(--rio) 45%,var(--oro));-webkit-background-clip:text;background-clip:text;opacity:.9}
 .pie-cols>div{padding:1.2rem 1.3rem;border:1px solid var(--linea);border-radius:18px;background:var(--vidrio);line-height:1.6}
+/* ventana de lugares */
+.ficha-lugar{position:fixed;inset:0;z-index:190;background:rgba(3,10,6,.78);backdrop-filter:blur(8px);display:grid;place-items:center;padding:1rem;animation:fl-in .3s ease}
+.ficha-lugar[hidden]{display:none!important}
+.fl-caja{position:relative;width:min(860px,100%);max-height:calc(100dvh - 2rem);overflow:auto;display:grid;grid-template-columns:1fr 1fr;border-radius:24px;background:#06200f;border:1.5px solid rgba(168,224,99,.45);box-shadow:0 30px 80px rgba(0,0,0,.6);animation:fl-sube .4s cubic-bezier(.2,.8,.2,1)}
+.fl-foto{margin:0;min-height:100%}.fl-foto img{width:100%;height:100%;object-fit:cover;display:block;max-height:560px}
+.fl-foto[hidden]{display:none}.fl-foto[hidden]+.fl-txt{grid-column:1/-1}
+.fl-txt{padding:2rem 1.8rem;color:#f3efe2}.fl-txt h3{font-size:clamp(1.6rem,3vw,2.2rem);margin:.6rem 0 .8rem;line-height:1.1}
+.fl-desc{color:#cfd8c8;margin-bottom:1rem;line-height:1.6}
+.fl-datos{list-style:none;display:grid;gap:.6rem;padding:0}
+.fl-datos li{padding:.7rem .9rem;border-radius:12px;background:rgba(168,224,99,.08);border-left:3px solid var(--lima);line-height:1.5}
+.fl-cerrar{position:absolute;top:.7rem;right:.7rem;z-index:2;width:42px;height:42px;border-radius:50%;border:0;background:var(--lima);color:#04140c;font-size:1.5rem;font-weight:800;cursor:pointer}
+.sin-scroll,.sin-scroll body{overflow:hidden}
+@keyframes fl-in{from{opacity:0}}@keyframes fl-sube{from{opacity:0;transform:translateY(30px) scale(.97)}}
+@media(max-width:700px){.fl-caja{grid-template-columns:1fr}.fl-foto img{max-height:42vh}.fl-txt{padding:1.4rem 1.2rem}}
+.lugar{cursor:pointer}
+/* historia y lugares: que nada se corte */
+.historia>.lead.voz,.lugares>.lead.voz,.historia>.desliza,.lugares>.desliza{padding-inline:var(--pad);max-width:1400px;margin-inline:auto}
+.desliza{display:flex;align-items:center;gap:.5rem;color:var(--lima);font-weight:700;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;margin-top:-1.2rem;margin-bottom:1.4rem}
+.desliza b{display:inline-block;animation:desliza 1.4s ease-in-out infinite}
+@keyframes desliza{50%{transform:translateX(10px)}}
+.hito{min-height:360px;justify-content:flex-start}
+.hito .anio{margin-bottom:1.6rem}
+.hito h3{margin-top:auto}
+.h-prog{height:4px;border-radius:4px;background:rgba(255,255,255,.1);margin:1.4rem var(--pad) 0;overflow:hidden}
+.h-prog i{display:block;height:100%;background:linear-gradient(90deg,var(--lima),var(--oro));transform-origin:0 50%;transform:scaleX(var(--p,0))}
+@media(max-width:800px){.h-prog{display:none}.hito{min-height:300px}}
