@@ -24,8 +24,8 @@ content:
           - { name: portada, label: "Portada · Foto de fondo del inicio", type: image }
           - { name: yo, label: "Presentación · Tu foto", type: image }
           - { name: ciudad, label: "Presentación · Vista de la ciudad", type: image }
-          - { name: majao, label: "Comidas · Majao", type: image }
-          - { name: locro, label: "Comidas · Locro carretero", type: image }
+          - { name: majao, label: "Comidas · Majadito de Charque", type: image }
+          - { name: locro, label: "Comidas · Majadito Aguachento", type: image }
           - { name: masaco, label: "Comidas · Masaco", type: image }
           - { name: surubi, label: "Comidas · Pescado de río", type: image }
           - { name: fiesta, label: "Danzas · Danza o desfile", type: image }
