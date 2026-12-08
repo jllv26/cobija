@@ -491,3 +491,4 @@ p+p{margin-top:.8rem}
 .h-prog{height:4px;border-radius:4px;background:rgba(255,255,255,.1);margin:1.4rem var(--pad) 0;overflow:hidden}
 .h-prog i{display:block;height:100%;background:linear-gradient(90deg,var(--lima),var(--oro));transform-origin:0 50%;transform:scaleX(var(--p,0))}
 @media(max-width:800px){.h-prog{display:none}.hito{min-height:300px}}
+.credito{display:block;margin-top:.4rem;font-size:.72rem;opacity:.7}

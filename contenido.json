@@ -7,21 +7,22 @@
     "ciudad": "assets/fotos/ciudad.jpg",
     "majao": "assets/fotos/majao.jpg",
     "locro": "assets/fotos/locro.jpg",
-    "masaco": "",
+    "masaco": "assets/fotos/masaco.jpg",
     "surubi": "assets/fotos/surubi.jpg",
-    "fiesta": "assets/fotos/fiesta.jpg",
+    "fiesta": "assets/fotos/danza.jpg",
     "puente": "assets/fotos/puente.jpg",
     "carreton": "assets/fotos/carreton.jpg",
     "plaza": "assets/fotos/plaza.jpg",
-    "pinata": "",
+    "pinata": "assets/fotos/pinata.jpg",
     "rio": "assets/fotos/rio.jpg",
     "entrevistado": "",
     "monumento_bahia": "assets/fotos/monumento-bahia.jpg",
-    "lago_bay": "",
+    "lago_bay": "assets/fotos/lago-bay.jpg",
     "pesca": "assets/fotos/g-pescador.jpg",
     "banda_atardecer": "assets/fotos/banda-atardecer.jpg",
     "banda_palmeras": "assets/fotos/banda-palmeras.jpg",
-    "banda_cielo": "assets/fotos/g-cielo.jpg"
+    "banda_cielo": "assets/fotos/g-cielo.jpg",
+    "patasca": "assets/fotos/patasca.jpg"
   },
   "galeria": [
     {
@@ -155,6 +156,34 @@
     {
       "foto": "assets/fotos/monumento-bahia.jpg",
       "pie": "Placa en homenaje a Bruno Racua, héroe de Bahía (1902)"
+    },
+    {
+      "foto": "assets/fotos/danza.jpg",
+      "pie": "Danza amazónica con traje de plumas en la entrada folklórica"
+    },
+    {
+      "foto": "assets/fotos/g-danza-1.jpg",
+      "pie": "Bailarina con tocado de plumas en la entrada"
+    },
+    {
+      "foto": "assets/fotos/g-danza-2.jpg",
+      "pie": "Comparsa con antorchas: danza de los pueblos amazónicos"
+    },
+    {
+      "foto": "assets/fotos/fiesta.jpg",
+      "pie": "Fuegos artificiales en el aniversario de Cobija"
+    },
+    {
+      "foto": "assets/fotos/pinata.jpg",
+      "pie": "Los arcos de colores del Parque Piñata al atardecer"
+    },
+    {
+      "foto": "assets/fotos/masaco.jpg",
+      "pie": "Masaco con charque y huevo, con su cafecito"
+    },
+    {
+      "foto": "assets/fotos/patasca.jpg",
+      "pie": "Patasca de res"
     }
   ],
   "lugares": {
