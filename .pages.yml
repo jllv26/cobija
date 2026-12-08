@@ -51,7 +51,7 @@ content:
         fields:
           - { name: foto, label: Foto, type: image }
           - { name: pie, label: Texto debajo de la foto, type: string }
-          - { name: tema, label: Tema, type: select, options: { values: ["Lugares", "Iglesia", "Comidas", "Fiestas y danzas", "Naturaleza"] } }
+          - { name: tema, label: Tema, type: select, options: { values: ["Lugares", "Iglesia", "Comidas", "Fiestas y danzas", "Naturaleza", "Atardeceres"] } }
 
       - name: lugares
         label: "Lugares: tu frase para cada uno"

@@ -289,11 +289,12 @@ fetch('contenido.json?v=' + Date.now(), { cache: 'no-store' })
     ['Une Cobija (Bolivia) con Brasiléia (Acre, Brasil).', 'Cruza el río Acre y se pasa a pie, en moto o en auto.', 'Por aquí se mueve el comercio diario entre los dos países.', 'Del lado boliviano te recibe el arco «Bienvenido a Cobija, la Perla del Acre».'],
     ['Batalla de Bahía: 11 de octubre de 1902, en la Guerra del Acre.', 'La Columna Porvenir, formada por civiles, defendió el lugar.', 'La tradición recuerda al flechero tacana Bruno Racua.', 'Una placa honra a Don Bruno Racua Tibubay, «hombre nativo del pueblo Takana».', 'De noche, el monumento se ilumina en medio de la rotonda.'],
     ['Muestra a un carretero con sombrero guiando a sus bueyes, que tiran del carretón.', 'Recuerda cómo se llevaba la carga en carretones cuando no había buenos caminos.', 'Está junto a las letras de COBIJA, uno de los lugares favoritos para tomarse fotos.'],
-    ['Su rosetón lleva el año 1930.', 'Una placa en su interior recuerda su refacción en 2007.', 'Su patrona es la Virgen del Pilar; su fiesta se celebra en octubre.'],
+    ['Su rosetón lleva el año 1930, cuando se construyó el templo.', 'En junio de 2007 fue refaccionada con recursos de la Fundación de Acción Social Integral Mutual Pando, en la gestión del párroco Jaime Süssli Alvis, según la placa de su interior.', 'Su patrona es la Virgen del Pilar; su fiesta se celebra en octubre.'],
     ['Un espacio para ir en familia, en el centro de la ciudad.'],
     ['Es la frontera natural entre Bolivia y Brasil.', 'En la otra orilla están Brasiléia y Epitaciolândia.'],
     ['Está en la zona de la Reserva Manuripi, en Pando.', 'Queda a unos 111 km de Cobija.']
   ];
+  const MINI = { 3: ['g-campanario', 'g-roseton', 'g-cristo', 'g-altar-virgen', 'g-placa-1930'], 5: ['g-crecida-1', 'g-puente-crecida', 'g-crecida-3'] };
   const foto = modal.querySelector('.fl-foto'), chip = modal.querySelector('.fl-chip'), tit = modal.querySelector('h3'),
         desc = modal.querySelector('.fl-desc'), ul = modal.querySelector('.fl-datos'), btn = modal.querySelector('.fl-cerrar');
   let ultimo = null;
@@ -308,7 +309,7 @@ fetch('contenido.json?v=' + Date.now(), { cache: 'no-store' })
       chip.textContent = card.querySelector('.chip')?.textContent || '';
       tit.textContent = card.querySelector('h3')?.textContent || '';
       desc.textContent = (card.querySelector('.l-info p')?.innerText || '').trim();
-      ul.innerHTML = (DATOS[i] || []).map(t => `<li>${t}</li>`).join('');
+      ul.innerHTML = (DATOS[i] || []).map(t => `<li>${t}</li>`).join('') + (MINI[i] ? '<li class="fl-mini">' + MINI[i].map(f => `<img src="assets/fotos/${f}.jpg" alt="" loading="lazy">`).join('') + '</li>' : '');
       modal.hidden = false; document.documentElement.classList.add('sin-scroll'); btn.focus();
     };
     card.addEventListener('click', abrir);
