@@ -10,13 +10,13 @@
     "masaco": "",
     "surubi": "assets/fotos/surubi.jpg",
     "fiesta": "assets/fotos/fiesta.jpg",
-    "puente": "",
+    "puente": "assets/fotos/puente.jpg",
     "carreton": "assets/fotos/carreton.jpg",
     "plaza": "assets/fotos/plaza.jpg",
     "pinata": "",
     "rio": "assets/fotos/rio.jpg",
     "entrevistado": "",
-    "monumento_bahia": "",
+    "monumento_bahia": "assets/fotos/monumento-bahia.jpg",
     "lago_bay": "",
     "pesca": "assets/fotos/g-pescador.jpg",
     "banda_atardecer": "assets/fotos/banda-atardecer.jpg",
@@ -139,6 +139,22 @@
     {
       "foto": "assets/fotos/g-sendero-palmeras.jpg",
       "pie": "Un sendero entre palmeras y buganvillas"
+    },
+    {
+      "foto": "assets/fotos/puente.jpg",
+      "pie": "Arco «Bienvenido a Cobija, la Perla del Acre»"
+    },
+    {
+      "foto": "assets/fotos/g-yo-amo-cobija.jpg",
+      "pie": "Las letras «Yo ♥ Cobija»"
+    },
+    {
+      "foto": "assets/fotos/g-plaza-dron.jpg",
+      "pie": "La plaza principal y la iglesia de noche, desde el dron"
+    },
+    {
+      "foto": "assets/fotos/monumento-bahia.jpg",
+      "pie": "Placa en homenaje a Bruno Racua, héroe de Bahía (1902)"
     }
   ],
   "lugares": {

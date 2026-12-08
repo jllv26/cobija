@@ -272,8 +272,8 @@ fetch('contenido.json?v=' + Date.now(), { cache: 'no-store' })
 (() => {
   const modal = document.getElementById('ficha-lugar'); if (!modal) return;
   const DATOS = [
-    ['Une Cobija (Bolivia) con Brasiléia (Acre, Brasil).', 'Cruza el río Acre y se pasa a pie, en moto o en auto.', 'Por aquí se mueve el comercio diario entre los dos países.'],
-    ['Batalla de Bahía: 11 de octubre de 1902, en la Guerra del Acre.', 'La Columna Porvenir, formada por civiles, defendió el lugar.', 'La tradición recuerda al flechero tacana Bruno Racua.'],
+    ['Une Cobija (Bolivia) con Brasiléia (Acre, Brasil).', 'Cruza el río Acre y se pasa a pie, en moto o en auto.', 'Por aquí se mueve el comercio diario entre los dos países.', 'Del lado boliviano te recibe el arco «Bienvenido a Cobija, la Perla del Acre».'],
+    ['Batalla de Bahía: 11 de octubre de 1902, en la Guerra del Acre.', 'La Columna Porvenir, formada por civiles, defendió el lugar.', 'La tradición recuerda al flechero tacana Bruno Racua.', 'Una placa honra a Don Bruno Racua Tibubay, «hombre nativo del pueblo Takana».'],
     ['El carretón tirado por bueyes recuerda cómo se llevaba la carga cuando no había buenos caminos.', 'Está junto a las letras de COBIJA, uno de los lugares favoritos para tomarse fotos.'],
     ['Su rosetón lleva el año 1930.', 'Una placa en su interior recuerda su refacción en 2007.', 'Su patrona es la Virgen del Pilar; su fiesta se celebra en octubre.'],
     ['Un espacio para ir en familia, en el centro de la ciudad.'],
