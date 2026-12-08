@@ -68,8 +68,22 @@ document.addEventListener('click', e => { if (e.target.closest('a, summary, .gal
 const grid = $('#galeria-grid'), visor = $('#visor'), vImg = $('img', visor), vTxt = $('p', visor);
 const fotos = (D.galeria || []).filter(g => g && limpia(g.foto));
 if (fotos.length) {
-  fotos.forEach(({ foto, pie = '' }) => {
-    const f = document.createElement('figure'); f.tabIndex = 0; f.className = 'revelar'; f.dataset.cursor = 'Ampliar';
+  const temas = [...new Set(fotos.map(g => g.tema || 'Más fotos'))];
+  if (temas.length > 1) {
+    const barra = document.createElement('div'); barra.className = 'gal-filtros'; barra.setAttribute('role', 'tablist');
+    ['Todas', ...temas].forEach((t, i) => {
+      const b = document.createElement('button'); b.type = 'button'; b.textContent = t; b.className = 'pill' + (i ? '' : ' on');
+      b.addEventListener('click', () => {
+        $$('button', barra).forEach(x => x.classList.toggle('on', x === b));
+        $$('figure', grid).forEach(f => { f.hidden = t !== 'Todas' && f.dataset.tema !== t; });
+        if (window.ScrollTrigger) ScrollTrigger.refresh();
+      });
+      barra.appendChild(b);
+    });
+    grid.before(barra);
+  }
+  fotos.forEach(({ foto, pie = '', tema = 'Más fotos' }) => {
+    const f = document.createElement('figure'); f.tabIndex = 0; f.className = 'revelar'; f.dataset.cursor = 'Ampliar'; f.dataset.tema = tema;
     const img = document.createElement('img'); img.src = foto.replace(/^\/+/, ''); img.alt = pie; img.loading = 'lazy';
     const cap = document.createElement('figcaption'); cap.textContent = pie;
     f.append(img, cap);
@@ -273,8 +287,8 @@ fetch('contenido.json?v=' + Date.now(), { cache: 'no-store' })
   const modal = document.getElementById('ficha-lugar'); if (!modal) return;
   const DATOS = [
     ['Une Cobija (Bolivia) con Brasiléia (Acre, Brasil).', 'Cruza el río Acre y se pasa a pie, en moto o en auto.', 'Por aquí se mueve el comercio diario entre los dos países.', 'Del lado boliviano te recibe el arco «Bienvenido a Cobija, la Perla del Acre».'],
-    ['Batalla de Bahía: 11 de octubre de 1902, en la Guerra del Acre.', 'La Columna Porvenir, formada por civiles, defendió el lugar.', 'La tradición recuerda al flechero tacana Bruno Racua.', 'Una placa honra a Don Bruno Racua Tibubay, «hombre nativo del pueblo Takana».'],
-    ['El carretón tirado por bueyes recuerda cómo se llevaba la carga cuando no había buenos caminos.', 'Está junto a las letras de COBIJA, uno de los lugares favoritos para tomarse fotos.'],
+    ['Batalla de Bahía: 11 de octubre de 1902, en la Guerra del Acre.', 'La Columna Porvenir, formada por civiles, defendió el lugar.', 'La tradición recuerda al flechero tacana Bruno Racua.', 'Una placa honra a Don Bruno Racua Tibubay, «hombre nativo del pueblo Takana».', 'De noche, el monumento se ilumina en medio de la rotonda.'],
+    ['Muestra a un carretero con sombrero guiando a sus bueyes, que tiran del carretón.', 'Recuerda cómo se llevaba la carga en carretones cuando no había buenos caminos.', 'Está junto a las letras de COBIJA, uno de los lugares favoritos para tomarse fotos.'],
     ['Su rosetón lleva el año 1930.', 'Una placa en su interior recuerda su refacción en 2007.', 'Su patrona es la Virgen del Pilar; su fiesta se celebra en octubre.'],
     ['Un espacio para ir en familia, en el centro de la ciudad.'],
     ['Es la frontera natural entre Bolivia y Brasil.', 'En la otra orilla están Brasiléia y Epitaciolândia.'],

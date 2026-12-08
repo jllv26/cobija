@@ -493,3 +493,25 @@ p+p{margin-top:.8rem}
 @media(max-width:800px){.h-prog{display:none}.hito{min-height:300px}}
 .credito{display:block;margin-top:.4rem;font-size:.72rem;opacity:.7}
 .p-cuerpo>div{min-width:0;max-width:100%;overflow-wrap:break-word}.p-cuerpo p{max-width:62ch}
+/* galería ordenada: filtros por tema y tamaños uniformes */
+.gal-filtros{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 1.4rem}
+.gal-filtros .pill{height:38px}
+.galeria{grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:auto;grid-auto-flow:row}
+.galeria figure,.galeria figure:nth-child(7n+1),.galeria figure:nth-child(7n+5){grid-column:auto;grid-row:auto;aspect-ratio:4/3;height:auto}
+.galeria figure[hidden]{display:none}
+@media(max-width:900px){.galeria{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:560px){.galeria{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* encuadre de fotos en Lugares */
+.lugar img[data-foto="puente"]{object-position:60% 50%}
+.lugar img[data-foto="monumento_bahia"]{object-position:50% 45%}
+.lugar img[data-foto="carreton"]{object-position:35% 50%}
+.lugar img[data-foto="rio"]{object-position:55% 60%}
+.lugar img[data-foto="pinata"]{object-position:40% 50%}
+.c-sabias{grid-column:1/-1}
+.sabias{list-style:none;display:grid;gap:.6rem;padding:0;margin-top:.6rem}
+.sabias li{padding:.7rem .9rem .7rem 2.2rem;position:relative;border-radius:12px;background:rgba(168,224,99,.07);line-height:1.55}
+.sabias li::before{content:"✦";position:absolute;left:.85rem;top:.7rem;color:var(--oro)}
+@media(min-width:901px){.c-sabias .sabias{grid-template-columns:repeat(3,1fr)}}
+.bufeo-ref{margin:0 0 1rem;border-radius:16px;overflow:hidden;max-width:320px}
+.bufeo-ref img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.bufeo-ref figcaption{font-size:.72rem;opacity:.75;padding:.4rem .2rem}

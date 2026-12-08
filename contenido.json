@@ -27,163 +27,208 @@
   "galeria": [
     {
       "foto": "assets/fotos/plaza.jpg",
-      "pie": "Iglesia Nuestra Señora del Pilar, frente a la plaza"
-    },
-    {
-      "foto": "assets/fotos/g-atardecer.jpg",
-      "pie": "Atardecer rojo sobre Cobija"
-    },
-    {
-      "foto": "assets/fotos/banda-atardecer.jpg",
-      "pie": "El cielo se enciende al caer la tarde"
-    },
-    {
-      "foto": "assets/fotos/g-pescador.jpg",
-      "pie": "Pescando a orillas del río Acre"
-    },
-    {
-      "foto": "assets/fotos/surubi.jpg",
-      "pie": "Surubí frito en rodajas con arroz, yuca y plátano"
-    },
-    {
-      "foto": "assets/fotos/g-majao-costilla.jpg",
-      "pie": "Majadito de charque con costilla, plátano frito y limonada"
-    },
-    {
-      "foto": "assets/fotos/g-sopa-chicha.jpg",
-      "pie": "Sopa casera con chicha de maíz"
-    },
-    {
-      "foto": "assets/fotos/g-pacu.jpg",
-      "pie": "Pacú frito con arroz"
-    },
-    {
-      "foto": "assets/fotos/g-altar.jpg",
-      "pie": "El altar de la iglesia"
-    },
-    {
-      "foto": "assets/fotos/g-divina.jpg",
-      "pie": "Señor de la Divina Misericordia, dentro de la iglesia"
-    },
-    {
-      "foto": "assets/fotos/banda-palmeras.jpg",
-      "pie": "Palmeras gigantes en el centro de la ciudad"
-    },
-    {
-      "foto": "assets/fotos/g-cielo.jpg",
-      "pie": "Cielo azul entre los árboles"
-    },
-    {
-      "foto": "assets/fotos/rio.jpg",
-      "pie": "Las luces de la frontera de noche"
-    },
-    {
-      "foto": "assets/fotos/g-dron-noche.jpg",
-      "pie": "Cobija de noche, vista desde el dron"
-    },
-    {
-      "foto": "assets/fotos/g-tucan.jpg",
-      "pie": "Un tucán en la palmera, con la ciudad de fondo"
-    },
-    {
-      "foto": "assets/fotos/g-majao-tabla.jpg",
-      "pie": "Majadito servido en tabla"
-    },
-    {
-      "foto": "assets/fotos/g-pescado-frito.jpg",
-      "pie": "Pescado frito con plátano y papas"
-    },
-    {
-      "foto": "assets/fotos/g-chicharron.jpg",
-      "pie": "Chicharrón con arroz, yuca y plátano"
-    },
-    {
-      "foto": "assets/fotos/g-sopa.jpg",
-      "pie": "Sopa casera con yuca"
-    },
-    {
-      "foto": "assets/fotos/g-agua-coco.jpg",
-      "pie": "Agua de coco bien fría"
-    },
-    {
-      "foto": "assets/fotos/g-platano-asado.jpg",
-      "pie": "Plátano y yuca asados a la brasa en la playa del río"
-    },
-    {
-      "foto": "assets/fotos/g-monte.jpg",
-      "pie": "Camino al monte amazónico"
+      "pie": "Iglesia Nuestra Señora del Pilar, frente a la plaza",
+      "tema": "Lugares"
     },
     {
       "foto": "assets/fotos/g-letras-cobija.jpg",
-      "pie": "Las letras de Cobija junto al monumento del carretón"
+      "pie": "Las letras de Cobija junto al monumento del carretón",
+      "tema": "Lugares"
     },
     {
       "foto": "assets/fotos/g-tres-cabezas.jpg",
-      "pie": "Monumento de las Tres Cabezas, en una rotonda de la ciudad"
-    },
-    {
-      "foto": "assets/fotos/g-iglesia-1930.jpg",
-      "pie": "La fachada de la iglesia: su rosetón lleva el año 1930"
-    },
-    {
-      "foto": "assets/fotos/g-iglesia-lateral.jpg",
-      "pie": "La iglesia Nuestra Señora del Pilar desde la plaza"
-    },
-    {
-      "foto": "assets/fotos/g-virgen-pilar.jpg",
-      "pie": "Virgen del Pilar, patrona de Cobija"
-    },
-    {
-      "foto": "assets/fotos/g-altar-tricolor.jpg",
-      "pie": "El altar adornado con la tricolor boliviana"
-    },
-    {
-      "foto": "assets/fotos/g-sendero-palmeras.jpg",
-      "pie": "Un sendero entre palmeras y buganvillas"
-    },
-    {
-      "foto": "assets/fotos/puente.jpg",
-      "pie": "Arco «Bienvenido a Cobija, la Perla del Acre»"
+      "pie": "Monumento de las Tres Cabezas, en una rotonda de la ciudad",
+      "tema": "Lugares"
     },
     {
       "foto": "assets/fotos/g-yo-amo-cobija.jpg",
-      "pie": "Las letras «Yo ♥ Cobija»"
+      "pie": "Las letras «Yo ♥ Cobija»",
+      "tema": "Lugares"
     },
     {
       "foto": "assets/fotos/g-plaza-dron.jpg",
-      "pie": "La plaza principal y la iglesia de noche, desde el dron"
-    },
-    {
-      "foto": "assets/fotos/monumento-bahia.jpg",
-      "pie": "Placa en homenaje a Bruno Racua, héroe de Bahía (1902)"
-    },
-    {
-      "foto": "assets/fotos/danza.jpg",
-      "pie": "Danza amazónica con traje de plumas en la entrada folklórica"
-    },
-    {
-      "foto": "assets/fotos/g-danza-1.jpg",
-      "pie": "Bailarina con tocado de plumas en la entrada"
-    },
-    {
-      "foto": "assets/fotos/g-danza-2.jpg",
-      "pie": "Comparsa con antorchas: danza de los pueblos amazónicos"
-    },
-    {
-      "foto": "assets/fotos/fiesta.jpg",
-      "pie": "Fuegos artificiales en el aniversario de Cobija"
+      "pie": "La plaza principal y la iglesia de noche, desde el dron",
+      "tema": "Lugares"
     },
     {
       "foto": "assets/fotos/pinata.jpg",
-      "pie": "Los arcos de colores del Parque Piñata al atardecer"
+      "pie": "Los arcos de colores del Parque Piñata al atardecer",
+      "tema": "Lugares"
+    },
+    {
+      "foto": "assets/fotos/g-arco-bienvenida.jpg",
+      "pie": "Arco «Bienvenido a Cobija, la Perla del Acre», junto al puente",
+      "tema": "Lugares"
+    },
+    {
+      "foto": "assets/fotos/g-puente-crecida.jpg",
+      "pie": "El puente atirantado y el río Acre crecido",
+      "tema": "Lugares"
+    },
+    {
+      "foto": "assets/fotos/g-placa-racua.jpg",
+      "pie": "Placa en homenaje a Bruno Racua, héroe de Bahía (1902)",
+      "tema": "Lugares"
+    },
+    {
+      "foto": "assets/fotos/g-dron-noche.jpg",
+      "pie": "Cobija de noche, vista desde el dron",
+      "tema": "Lugares"
+    },
+    {
+      "foto": "assets/fotos/rio.jpg",
+      "pie": "Las luces de la frontera de noche",
+      "tema": "Lugares"
+    },
+    {
+      "foto": "assets/fotos/g-iglesia-1930.jpg",
+      "pie": "La fachada de la iglesia: su rosetón lleva el año 1930",
+      "tema": "Iglesia"
+    },
+    {
+      "foto": "assets/fotos/g-iglesia-lateral.jpg",
+      "pie": "La iglesia Nuestra Señora del Pilar desde la plaza",
+      "tema": "Iglesia"
+    },
+    {
+      "foto": "assets/fotos/g-virgen-pilar.jpg",
+      "pie": "Virgen del Pilar, patrona de Cobija",
+      "tema": "Iglesia"
+    },
+    {
+      "foto": "assets/fotos/g-altar-tricolor.jpg",
+      "pie": "El altar adornado con la tricolor boliviana",
+      "tema": "Iglesia"
+    },
+    {
+      "foto": "assets/fotos/g-altar.jpg",
+      "pie": "El altar de la iglesia",
+      "tema": "Iglesia"
+    },
+    {
+      "foto": "assets/fotos/g-divina.jpg",
+      "pie": "Señor de la Divina Misericordia, dentro de la iglesia",
+      "tema": "Iglesia"
+    },
+    {
+      "foto": "assets/fotos/surubi.jpg",
+      "pie": "Surubí frito en rodajas con arroz, yuca y plátano",
+      "tema": "Comidas"
+    },
+    {
+      "foto": "assets/fotos/g-majao-costilla.jpg",
+      "pie": "Majadito de charque con costilla, plátano frito y limonada",
+      "tema": "Comidas"
+    },
+    {
+      "foto": "assets/fotos/g-majao-tabla.jpg",
+      "pie": "Majadito servido en tabla",
+      "tema": "Comidas"
+    },
+    {
+      "foto": "assets/fotos/g-sopa-chicha.jpg",
+      "pie": "Sopa casera con chicha de maíz",
+      "tema": "Comidas"
+    },
+    {
+      "foto": "assets/fotos/g-pacu.jpg",
+      "pie": "Pacú frito con arroz",
+      "tema": "Comidas"
+    },
+    {
+      "foto": "assets/fotos/g-pescado-frito.jpg",
+      "pie": "Pescado frito con plátano y papas",
+      "tema": "Comidas"
+    },
+    {
+      "foto": "assets/fotos/g-chicharron.jpg",
+      "pie": "Chicharrón con arroz, yuca y plátano",
+      "tema": "Comidas"
+    },
+    {
+      "foto": "assets/fotos/g-sopa.jpg",
+      "pie": "Sopa casera con yuca",
+      "tema": "Comidas"
+    },
+    {
+      "foto": "assets/fotos/g-agua-coco.jpg",
+      "pie": "Agua de coco bien fría",
+      "tema": "Comidas"
+    },
+    {
+      "foto": "assets/fotos/g-platano-asado.jpg",
+      "pie": "Plátano y yuca asados a la brasa en la playa del río",
+      "tema": "Comidas"
     },
     {
       "foto": "assets/fotos/masaco.jpg",
-      "pie": "Masaco con charque y huevo, con su cafecito"
+      "pie": "Masaco con charque y huevo, con su cafecito",
+      "tema": "Comidas"
     },
     {
       "foto": "assets/fotos/patasca.jpg",
-      "pie": "Patasca de res"
+      "pie": "Patasca de res",
+      "tema": "Comidas"
+    },
+    {
+      "foto": "assets/fotos/danza.jpg",
+      "pie": "Danza amazónica con traje de plumas en la entrada folklórica",
+      "tema": "Fiestas y danzas"
+    },
+    {
+      "foto": "assets/fotos/g-danza-1.jpg",
+      "pie": "Bailarina con tocado de plumas en la entrada",
+      "tema": "Fiestas y danzas"
+    },
+    {
+      "foto": "assets/fotos/g-danza-2.jpg",
+      "pie": "Comparsa con antorchas: danza de los pueblos amazónicos",
+      "tema": "Fiestas y danzas"
+    },
+    {
+      "foto": "assets/fotos/fiesta.jpg",
+      "pie": "Fuegos artificiales en el aniversario de Cobija",
+      "tema": "Fiestas y danzas"
+    },
+    {
+      "foto": "assets/fotos/g-atardecer.jpg",
+      "pie": "Atardecer rojo sobre Cobija",
+      "tema": "Naturaleza"
+    },
+    {
+      "foto": "assets/fotos/banda-atardecer.jpg",
+      "pie": "El cielo se enciende al caer la tarde",
+      "tema": "Naturaleza"
+    },
+    {
+      "foto": "assets/fotos/g-pescador.jpg",
+      "pie": "Pescando a orillas del río Acre",
+      "tema": "Naturaleza"
+    },
+    {
+      "foto": "assets/fotos/banda-palmeras.jpg",
+      "pie": "Palmeras gigantes en el centro de la ciudad",
+      "tema": "Naturaleza"
+    },
+    {
+      "foto": "assets/fotos/g-cielo.jpg",
+      "pie": "Cielo azul entre los árboles",
+      "tema": "Naturaleza"
+    },
+    {
+      "foto": "assets/fotos/g-tucan.jpg",
+      "pie": "Un tucán en la palmera, con la ciudad de fondo",
+      "tema": "Naturaleza"
+    },
+    {
+      "foto": "assets/fotos/g-monte.jpg",
+      "pie": "Camino al monte amazónico",
+      "tema": "Naturaleza"
+    },
+    {
+      "foto": "assets/fotos/g-sendero-palmeras.jpg",
+      "pie": "Un sendero entre palmeras y buganvillas",
+      "tema": "Naturaleza"
     }
   ],
   "lugares": {
